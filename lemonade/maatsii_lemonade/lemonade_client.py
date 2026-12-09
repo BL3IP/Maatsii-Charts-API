@@ -4,7 +4,7 @@ Docs checked 2026-12-09 against lemonade-sdk/lemonade main:
 POST /v1/chat/completions on port 13305.
 Vision input is a content array of text plus image_url data URLs.
 GET /v1/system-info reports hardware. GET /v1/health reports the server version.
-Models with the vision label accept images. Qwen3.5-4B-GGUF is a current hot vision model.
+Models with the vision label accept images. Gemma-4-E2B-it-GGUF is a current hot vision model.
 The docs image example uses Qwen3.5-0.8B-GGUF.
 """
 
@@ -19,7 +19,7 @@ import urllib.request
 from maatsii_lemonade.parse import VisionRead, extract_json_object, parse_vision_object
 
 DEFAULT_BASE_URL = "http://localhost:13305/v1"
-DEFAULT_MODEL = "Qwen3.5-4B-GGUF"
+DEFAULT_MODEL = "Gemma-4-E2B-it-GGUF"
 # Documented image-input example in docs/api/openai.md. Small enough to smoke-test.
 SMALL_VISION_MODEL = "Qwen3.5-0.8B-GGUF"
 # Catalog entry whose name and recipe target Strix Halo (gfx1151) and carries the vision label.

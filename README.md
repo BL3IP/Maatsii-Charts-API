@@ -48,4 +48,4 @@ The public JPEG rules (canonical ids `c1` to `c200`, `?raw=1`, a fresh `cb` on e
 * Registry: `com.maatsii/linreg`
 * Site: https://maatsii.com
 
-Support: hello@sentinelfabric.com
+Support: hello@maatsii.com

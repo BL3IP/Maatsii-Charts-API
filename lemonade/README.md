@@ -85,10 +85,10 @@ lemonade status
 
 Other systems: https://github.com/lemonade-sdk/lemonade/blob/main/docs/guide/install/README.md
 
-Pull a vision model. `Qwen3.5-4B-GGUF` is labeled `vision` and `hot` in the Lemonade server catalog. The API docs use `Qwen3.5-0.8B-GGUF` as the small image example. On Strix Halo the catalog includes `Qwen3.8-27B-ROCmFP4-STRIX-MTP` with a `vision` label. Confirm the id with `lemonade list` before you pull. Names move.
+Pull a vision model. `Gemma-4-E2B-it-GGUF` is labeled `vision` and `hot` in the Lemonade server catalog. The API docs use `Qwen3.5-0.8B-GGUF` as the small image example. On Strix Halo the catalog includes `Qwen3.8-27B-ROCmFP4-STRIX-MTP` with a `vision` label. Confirm the id with `lemonade list` before you pull. Names move.
 
 ```bash
-lemonade pull Qwen3.5-4B-GGUF
+lemonade pull Gemma-4-E2B-it-GGUF
 curl -s http://localhost:13305/v1/health
 ```
 
@@ -129,7 +129,7 @@ python3 -m maatsii_lemonade run \
   --loops 1 \
   --workers 2 \
   --max-charts 2 \
-  --model Qwen3.5-4B-GGUF
+  --model Gemma-4-E2B-it-GGUF
 ```
 
 `--loops` is the service loop. Use a large loop count and `--pause-seconds 30` for a session. `--max-charts 0` asks Maatsii for every chart in the group. `--workers` is how many desks run at once.
@@ -221,7 +221,7 @@ Maatsii MCP does not need a key. Lemonade does not need a key unless you set `LE
 ```text
 python3 -m maatsii_lemonade demo
 python3 -m maatsii_lemonade run --fixture --desks NQ,BTC --loops 2 --workers 2
-python3 -m maatsii_lemonade bench --desks NQ --model Qwen3.5-4B-GGUF --out lemonade/benchmark-out
+python3 -m maatsii_lemonade bench --desks NQ --model Gemma-4-E2B-it-GGUF --out lemonade/benchmark-out
 ```
 
 Env vars: `LEMONADE_BASE_URL`, `LEMONADE_MODEL`, `LEMONADE_API_KEY`, `MAATSII_MCP_URL`.

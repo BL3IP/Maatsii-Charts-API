@@ -55,7 +55,7 @@ class ParseTests(unittest.TestCase):
             {
                 "trend": "Up",
                 "regression_channel_position": "at_support",
-                "matched_setup": {"id": "11", "name": "Fan Line Bounce"},
+                "matched_setup": {"id": "11", "name": "Demo fan setup A"},
                 "confidence": 82,
                 "dominant_bias": "long",
                 "raw_vision_text": "Held the green fan.",
@@ -182,7 +182,7 @@ class McpShapeTests(unittest.TestCase):
                                 {
                                     "best": {
                                         "id": "#11",
-                                        "name": "Fan Line Bounce",
+                                        "name": "Demo fan setup A",
                                         "fit": "strong fit",
                                     }
                                 }
@@ -224,13 +224,13 @@ class McpShapeTests(unittest.TestCase):
 class LemonadeRequestTests(unittest.TestCase):
     def test_chat_body_uses_image_url_data_uri(self) -> None:
         body = build_chat_body(
-            model="Qwen3.5-4B-GGUF",
+            model="Gemma-4-E2B-it-GGUF",
             prompt="Read the right axis.",
             image_bytes=b"\xff\xd8\xff",
             mime_type="image/jpeg",
             response_format=True,
         )
-        self.assertEqual(body["model"], "Qwen3.5-4B-GGUF")
+        self.assertEqual(body["model"], "Gemma-4-E2B-it-GGUF")
         content = body["messages"][1]["content"]
         self.assertEqual(content[0]["type"], "text")
         self.assertEqual(content[1]["type"], "image_url")
@@ -295,7 +295,7 @@ class LemonadeRequestTests(unittest.TestCase):
         # The first attempt raises before a response. Patch the client method instead.
         client = LemonadeClient(
             "http://127.0.0.1:13305/v1",
-            model="Qwen3.5-4B-GGUF",
+            model="Gemma-4-E2B-it-GGUF",
             opener=opener,
         )
 

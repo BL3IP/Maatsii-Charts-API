@@ -13,19 +13,19 @@
   "setup_cards": [
     {
       "id": "#11",
-      "name": "Fan Line Bounce",
+      "name": "Demo fan setup A",
       "category": "trend_momentum",
       "direction": "LONG",
-      "description": "Use fan lines as dynamic support and resistance in established trends",
+      "description": "Neutral demo card for offline tests. Real names and playbooks are returned by the connector.",
       "strengthTier": "consolidation/range",
       "appliesTo": "all timeframes"
     },
     {
       "id": "#3",
-      "name": "Fan Range Oscillation",
-      "category": "range",
+      "name": "Demo fan setup B",
+      "category": "statistical",
       "direction": "LONG",
-      "description": "Trade between established fan boundaries",
+      "description": "Neutral demo card for offline tests. Real names and playbooks are returned by the connector.",
       "strengthTier": "consolidation/range",
       "appliesTo": "all timeframes"
     }
@@ -44,7 +44,7 @@
         "read": {
           "trend": "up",
           "regression_channel_position": "at_support",
-          "matched_setup": {"id": "#11", "name": "Fan Line Bounce"},
+          "matched_setup": {"id": "#11", "name": "Demo fan setup A"},
           "confidence": 0.82,
           "dominant_bias": "LONG",
           "raw_vision_text": "Price pulled back to the rising 15M EQ and held green fan support.",
@@ -55,7 +55,7 @@
           }
         },
         "match": {
-          "best": {"id": "#11", "name": "Fan Line Bounce", "fit": "strong fit"},
+          "best": {"id": "#11", "name": "Demo fan setup A", "fit": "strong fit"},
           "alternates": []
         }
       },
@@ -71,7 +71,7 @@
         "read": {
           "trend": "sideways",
           "regression_channel_position": "at_eq",
-          "matched_setup": {"id": "#3", "name": "Fan Range Oscillation"},
+          "matched_setup": {"id": "#3", "name": "Demo fan setup B"},
           "confidence": 0.55,
           "dominant_bias": "ANY",
           "raw_vision_text": "Price oscillates around the 1H EQ.",
@@ -80,7 +80,7 @@
           }
         },
         "match": {
-          "best": {"id": "#11", "name": "Fan Line Bounce", "fit": "weak fit"},
+          "best": {"id": "#11", "name": "Demo fan setup A", "fit": "weak fit"},
           "alternates": []
         }
       }
@@ -98,7 +98,7 @@
         "read": {
           "trend": "up",
           "regression_channel_position": "above_eq",
-          "matched_setup": {"id": "#11", "name": "Fan Line Bounce"},
+          "matched_setup": {"id": "#11", "name": "Demo fan setup A"},
           "confidence": 0.74,
           "dominant_bias": "LONG",
           "raw_vision_text": "BTC holds above the 1H EQ.",
@@ -107,7 +107,7 @@
           }
         },
         "match": {
-          "best": {"id": "#11", "name": "Fan Line Bounce", "fit": "strong fit"},
+          "best": {"id": "#11", "name": "Demo fan setup A", "fit": "strong fit"},
           "alternates": []
         }
       },

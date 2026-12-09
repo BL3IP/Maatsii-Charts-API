@@ -9,7 +9,7 @@ description = "Local vision chart analyst. Maatsii chart desks read by an AMD Le
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
-authors = [{ name = "BL3IP / Maatsii" }]
+authors = [{ name = "Maatsii, created by BL3 LLC", email = "hello@maatsii.com" }]
 keywords = ["lemonade", "amd", "maatsii", "mcp", "vision"]
 dependencies = []
 
@@ -18,6 +18,9 @@ maatsii-lemonade = "maatsii_lemonade.cli:main"
 
 [project.urls]
 Homepage = "https://maatsii.com"
+Repository = "https://github.com/BL3IP/Maatsii-Charts-API"
+Issues = "https://github.com/BL3IP/Maatsii-Charts-API/issues"
+Documentation = "https://github.com/BL3IP/Maatsii-Charts-API/tree/main/lemonade"
 Lemonade = "https://github.com/lemonade-sdk/lemonade"
 
 [tool.setuptools.packages.find]

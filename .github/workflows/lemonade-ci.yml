@@ -7,12 +7,30 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run Lemonade analyst tests
+        env:
+          PYTHONPATH: lemonade
+        run: python -m unittest discover -s lemonade/tests -v
+      - name: Run the offline demo
+        run: bash lemonade/scripts/demo.sh
+
+  lint-docs:
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Run Lemonade analyst tests
-        env:
-          PYTHONPATH: lemonade
-        run: python -m unittest discover -s lemonade/tests -v
+      - name: Dashes, JSON validity and playbook keys
+        # Scope: the Lemonade analyst and the files this workflow owns.
+        # The older API docs at the repo root are brought in line by a separate docs upgrade.
+        run: python scripts/check_dashes.py lemonade scripts .github README.md LICENSE
