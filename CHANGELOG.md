@@ -5,6 +5,7 @@ Format: Keep a Changelog. Dates are YYYY-MM-DD.
 ## Unreleased
 
 ### Added
+- `FUNDING.yml`, a Support section in the README, and `lemonade/BENCHMARKS.md`.
 - `scripts/sync_from_live.py`: mirrors the six live docs, the connector chart map and the shared facts. Supports `--check` and `--write`.
 - Weekly drift check workflow that fails when a mirror differs from live.
 - `docs/llm/llm.txt`, the live chart map for all 200 charts.
