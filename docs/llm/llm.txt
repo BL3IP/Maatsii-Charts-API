@@ -1,0 +1,326 @@
+# Maatsii Chart Streaming API
+# Real-time financial chart images via HTTP
+
+**Use the MCP connector first:** https://mcp.maatsii.com/mcp (streamable HTTP, no auth). It has the chart map, live frames, setups, guides and the analysis framework built in. Setup: https://maatsii.com/#connect
+This file is the static chart map for direct HTTP use.
+
+Total Charts: 200
+Total Groups: 25
+
+**Documentation for AI Agents**: See /llms.txt for AI-optimized API specs
+
+## Group Organization
+
+Maatsii uses a **25-group API taxonomy** documented in claude.json, gpt.json, and grok.json.
+
+**This document lists all 25 API groups below.**
+
+## Quick Start
+
+GET /{id}.jpg        -> HTML dashboard (browser) with chart, refresh button, doc links
+GET /{id}.jpg?raw=1  -> Direct binary JPEG (agents, chatbots, automation, API)
+
+**For AI agents / chatbots / automation:** ALWAYS use `?raw=1` to get the direct JPEG.
+**For humans in browsers:** Visit without `?raw=1` to see the interactive dashboard.
+
+Examples (for agents, always use ?raw=1):
+  https://api.maatsii.com/c1.jpg?raw=1     -> Nasdaq futures 100-tick (direct JPEG)
+  https://api.maatsii.com/c11.jpg?raw=1    -> S&P 500 futures 1-hour (direct JPEG)
+  https://api.maatsii.com/c71.jpg?raw=1    -> Bitcoin daily (direct JPEG)
+
+Examples (for browsers, no ?raw=1 needed):
+  https://api.maatsii.com/c1.jpg           -> HTML dashboard with chart + doc links
+  https://api.maatsii.com/c11.jpg          -> HTML dashboard with chart + doc links
+
+Note: Chart IDs (c1-c200) are stable keys. Always include .jpg extension.
+
+## Timeframe Suffixes
+
+100T, 1000T = Tick-based (100 or 1000 ticks per bar)
+1M, 3M, 5M, 10M, 15M, 30M = Minutes
+1H, 4H, 6H = Hours
+1D = Daily
+
+================================================================================
+## COMPLETE CHART MAP (200 Charts, 25 API Groups)
+================================================================================
+
+**For AI agents:** Append ?raw=1 to any URL below to get direct binary JPEG.
+Example: https://api.maatsii.com/c1.jpg?raw=1
+
+Format: CHART_ID | TICKER | URL | GROUP | DESCRIPTION
+
+# Group 01 NQ - 6 charts
+
+C1 | NQ1! | https://api.maatsii.com/c1.jpg | 01 NQ | NQ1!, 100T
+C2 | NQ1! | https://api.maatsii.com/c2.jpg | 01 NQ | NQ1!, 1000T
+C3 | NQ1! | https://api.maatsii.com/c3.jpg | 01 NQ | NQ1!, 1M
+C4 | NQ1! | https://api.maatsii.com/c4.jpg | 01 NQ | NQ1!, 15M
+C5 | NQ1! | https://api.maatsii.com/c5.jpg | 01 NQ | NQ1!, 1H
+C6 | NQ1! | https://api.maatsii.com/c6.jpg | 01 NQ | NQ1!, 4H
+
+# Group 02 ES - 6 charts
+
+C7 | ES1! | https://api.maatsii.com/c7.jpg | 02 ES | ES1!, 100T
+C8 | ES1! | https://api.maatsii.com/c8.jpg | 02 ES | ES1!, 1000T
+C9 | ES1! | https://api.maatsii.com/c9.jpg | 02 ES | ES1!, 1M
+C10 | ES1! | https://api.maatsii.com/c10.jpg | 02 ES | ES1!, 15M
+C11 | ES1! | https://api.maatsii.com/c11.jpg | 02 ES | ES1!, 1H
+C12 | ES1! | https://api.maatsii.com/c12.jpg | 02 ES | ES1!, 4H
+
+# Group 16 Gold - 5 charts
+
+C13 | GC1! | https://api.maatsii.com/c13.jpg | 16 Gold | GC1!, 15M
+C14 | GC1! | https://api.maatsii.com/c14.jpg | 16 Gold | GC1!, 1H
+C24 | GC1! | https://api.maatsii.com/c24.jpg | 16 Gold | GC1!, 1M
+C58 | GC1! | https://api.maatsii.com/c58.jpg | 16 Gold | GC1!, 100T
+C123 | GC1! | https://api.maatsii.com/c123.jpg | 16 Gold | GC1!, 1000T
+
+# Group 17 Energy - 11 charts
+
+C15 | CL1! | https://api.maatsii.com/c15.jpg | 17 Energy | CL1!, 1M
+C16 | CL1! | https://api.maatsii.com/c16.jpg | 17 Energy | CL1!, 15M
+C17 | CL1! | https://api.maatsii.com/c17.jpg | 17 Energy | CL1!, 30M
+C18 | CL1! | https://api.maatsii.com/c18.jpg | 17 Energy | CL1!, 1H
+C19 | CL1! | https://api.maatsii.com/c19.jpg | 17 Energy | CL1!, 4H
+C20 | CL1! | https://api.maatsii.com/c20.jpg | 17 Energy | CL1!, 6H
+C21 | CL1! | https://api.maatsii.com/c21.jpg | 17 Energy | CL1!, 1D
+C148 | BRN1!/CL1! | https://api.maatsii.com/c148.jpg | 17 Energy | BRN1!/CL1!, 1H
+C149 | RB1!/CL1! | https://api.maatsii.com/c149.jpg | 17 Energy | RB1!/CL1!, 1H
+C150 | HO1!/CL1! | https://api.maatsii.com/c150.jpg | 17 Energy | HO1!/CL1!, 1H
+C151 | NG1!/CL1! | https://api.maatsii.com/c151.jpg | 17 Energy | NG1!/CL1!, 1H
+
+# Group 08 Yield Curve & Credit - 20 charts
+
+C22 | TIP/US10Y | https://api.maatsii.com/c22.jpg | 08 Yield Curve & Credit | TIP/US10Y, 1D
+C23 | TLT/LQD | https://api.maatsii.com/c23.jpg | 08 Yield Curve & Credit | TLT/LQD, 1D
+C28 | TIP/DXY | https://api.maatsii.com/c28.jpg | 08 Yield Curve & Credit | TIP/DXY, 1D
+C30 | TNX | https://api.maatsii.com/c30.jpg | 08 Yield Curve & Credit | TNX, 1H
+C35 | LQD/IEF | https://api.maatsii.com/c35.jpg | 08 Yield Curve & Credit | LQD/IEF, 10M
+C37 | HYG | https://api.maatsii.com/c37.jpg | 08 Yield Curve & Credit | HYG, 4H
+C40 | JNK/HYG | https://api.maatsii.com/c40.jpg | 08 Yield Curve & Credit | JNK/HYG, 1H
+C42 | SOFR/US02Y | https://api.maatsii.com/c42.jpg | 08 Yield Curve & Credit | SOFR/US02Y, 5M
+C47 | HYG/TLT/US02Y | https://api.maatsii.com/c47.jpg | 08 Yield Curve & Credit | HYG/TLT/US02Y, 15M
+C113 | US10Y | https://api.maatsii.com/c113.jpg | 08 Yield Curve & Credit | US10Y, 1D
+C132 | HYG/TLT | https://api.maatsii.com/c132.jpg | 08 Yield Curve & Credit | HYG/TLT, 1H
+C133 | HYG/IEF | https://api.maatsii.com/c133.jpg | 08 Yield Curve & Credit | HYG/IEF, 1H
+C139 | US02Y/US10Y | https://api.maatsii.com/c139.jpg | 08 Yield Curve & Credit | US02Y/US10Y, 1D
+C140 | US03M/US10Y | https://api.maatsii.com/c140.jpg | 08 Yield Curve & Credit | US03M/US10Y, 1D
+C141 | US10Y/US30Y | https://api.maatsii.com/c141.jpg | 08 Yield Curve & Credit | US10Y/US30Y, 1D
+C142 | TLT/IEF | https://api.maatsii.com/c142.jpg | 08 Yield Curve & Credit | TLT/IEF, 1H
+C143 | HYG/LQD | https://api.maatsii.com/c143.jpg | 08 Yield Curve & Credit | HYG/LQD, 1H
+C168 | USDJPY/US10Y | https://api.maatsii.com/c168.jpg | 08 Yield Curve & Credit | USDJPY/US10Y, 1H
+C189 | TNX/FVX.P | https://api.maatsii.com/c189.jpg | 08 Yield Curve & Credit | TNX/FVX.P, 1H
+C190 | FVX.P/IRX.P | https://api.maatsii.com/c190.jpg | 08 Yield Curve & Credit | FVX.P/IRX.P, 1H
+
+# Group 23 Volatility - 9 charts
+
+C25 | MOVE | https://api.maatsii.com/c25.jpg | 23 Volatility | MOVE, 1D
+C29 | VIX | https://api.maatsii.com/c29.jpg | 23 Volatility | VIX, 4H
+C33 | VIX | https://api.maatsii.com/c33.jpg | 23 Volatility | VIX, 15M
+C134 | VIX/VIX3M | https://api.maatsii.com/c134.jpg | 23 Volatility | VIX/VIX3M, 5M
+C135 | VIX9D/VIX | https://api.maatsii.com/c135.jpg | 23 Volatility | VIX9D/VIX, 5M
+C136 | VVIX/VIX | https://api.maatsii.com/c136.jpg | 23 Volatility | VVIX/VIX, 1H
+C137 | SVIX/VIX | https://api.maatsii.com/c137.jpg | 23 Volatility | SVIX/VIX, 1D
+C138 | UVXY/SVIX | https://api.maatsii.com/c138.jpg | 23 Volatility | UVXY/SVIX, 1H
+C187 | VIX/VVIX | https://api.maatsii.com/c187.jpg | 23 Volatility | VIX/VVIX, 1H
+
+# Group 25 Global & Macro - 8 charts
+
+C26 | EWG/DAX | https://api.maatsii.com/c26.jpg | 25 Global & Macro | EWG/DAX, 10M
+C27 | FXI/BTCUSD | https://api.maatsii.com/c27.jpg | 25 Global & Macro | FXI/BTCUSD, 15M
+C46 | MOVE/US02Y/US10Y | https://api.maatsii.com/c46.jpg | 25 Global & Macro | MOVE/US02Y/US10Y, 1H
+C158 | DEU40/SPX500USD | https://api.maatsii.com/c158.jpg | 25 Global & Macro | DEU40/SPX500USD, 1H
+C159 | UK100GBP/SPX500USD | https://api.maatsii.com/c159.jpg | 25 Global & Macro | UK100GBP/SPX500USD, 1D
+C160 | JPN225/SPX500USD | https://api.maatsii.com/c160.jpg | 25 Global & Macro | JPN225/SPX500USD, 1H
+C161 | HK50/SPX500USD | https://api.maatsii.com/c161.jpg | 25 Global & Macro | HK50/SPX500USD, 1D
+C164 | IWF/IWD | https://api.maatsii.com/c164.jpg | 25 Global & Macro | IWF/IWD, 1D
+
+# Group 21 Mega-Cap Tech - 10 charts
+
+C31 | XLK | https://api.maatsii.com/c31.jpg | 21 Mega-Cap Tech | XLK, 1H
+C175 | NVDA | https://api.maatsii.com/c175.jpg | 21 Mega-Cap Tech | NVDA, 1H
+C176 | AAPL | https://api.maatsii.com/c176.jpg | 21 Mega-Cap Tech | AAPL, 1H
+C177 | AMZN | https://api.maatsii.com/c177.jpg | 21 Mega-Cap Tech | AMZN, 1H
+C178 | INTC | https://api.maatsii.com/c178.jpg | 21 Mega-Cap Tech | INTC, 1H
+C183 | GOOGL | https://api.maatsii.com/c183.jpg | 21 Mega-Cap Tech | GOOGL, 1H
+C184 | META | https://api.maatsii.com/c184.jpg | 21 Mega-Cap Tech | META, 1H
+C185 | AMD | https://api.maatsii.com/c185.jpg | 21 Mega-Cap Tech | AMD, 1H
+C186 | PDD | https://api.maatsii.com/c186.jpg | 21 Mega-Cap Tech | PDD, 1H
+C195 | MSFT | https://api.maatsii.com/c195.jpg | 21 Mega-Cap Tech | MSFT, 1H
+
+# Group 20 Semiconductors - 6 charts
+
+C32 | SOXX/SMH | https://api.maatsii.com/c32.jpg | 20 Semiconductors | SOXX/SMH, 1H
+C39 | NVDA/NQ1! | https://api.maatsii.com/c39.jpg | 20 Semiconductors | NVDA/NQ1!, 3M
+C41 | NVDA/ES1! | https://api.maatsii.com/c41.jpg | 20 Semiconductors | NVDA/ES1!, 30M
+C44 | SMCI/NVDA/TSM | https://api.maatsii.com/c44.jpg | 20 Semiconductors | SMCI/NVDA/TSM, 15M
+C165 | SOXX/QQQ | https://api.maatsii.com/c165.jpg | 20 Semiconductors | SOXX/QQQ, 5M
+C191 | SMCI | https://api.maatsii.com/c191.jpg | 20 Semiconductors | SMCI, 1H
+
+# Group 19 ETFs & Rotation - 11 charts
+
+C34 | SPYG/SPYV | https://api.maatsii.com/c34.jpg | 19 ETFs & Rotation | SPYG/SPYV, 1H
+C43 | XLC/XLK/XLV | https://api.maatsii.com/c43.jpg | 19 ETFs & Rotation | XLC/XLK/XLV, 1H
+C48 | RSP/SPY/IWM | https://api.maatsii.com/c48.jpg | 19 ETFs & Rotation | RSP/SPY/IWM, 30M
+C124 | SPY/IWM | https://api.maatsii.com/c124.jpg | 19 ETFs & Rotation | SPY/IWM, 5M
+C125 | SPY/QQQ | https://api.maatsii.com/c125.jpg | 19 ETFs & Rotation | SPY/QQQ, 5M
+C126 | SPY/RSP | https://api.maatsii.com/c126.jpg | 19 ETFs & Rotation | SPY/RSP, 5M
+C127 | SPY/XLP | https://api.maatsii.com/c127.jpg | 19 ETFs & Rotation | SPY/XLP, 5M
+C196 | SPY | https://api.maatsii.com/c196.jpg | 19 ETFs & Rotation | SPY, 1H
+C197 | QQQ | https://api.maatsii.com/c197.jpg | 19 ETFs & Rotation | QQQ, 1H
+C198 | IWM | https://api.maatsii.com/c198.jpg | 19 ETFs & Rotation | IWM, 1H
+C199 | XBI | https://api.maatsii.com/c199.jpg | 19 ETFs & Rotation | XBI, 1H
+
+# Group 11 FX JPY & Other - 9 charts
+
+C36 | USDJPY | https://api.maatsii.com/c36.jpg | 11 FX JPY & Other | USDJPY, 1000T
+C87 | 6J1 | https://api.maatsii.com/c87.jpg | 11 FX JPY & Other | 6J1, 15M
+C88 | 6J1 | https://api.maatsii.com/c88.jpg | 11 FX JPY & Other | 6J1, 1H
+C89 | 6A1 | https://api.maatsii.com/c89.jpg | 11 FX JPY & Other | 6A1, 15M
+C90 | 6A1 | https://api.maatsii.com/c90.jpg | 11 FX JPY & Other | 6A1, 1H
+C95 | AUDUSD | https://api.maatsii.com/c95.jpg | 11 FX JPY & Other | AUDUSD, 5M
+C96 | AUDUSD | https://api.maatsii.com/c96.jpg | 11 FX JPY & Other | AUDUSD, 1H
+C97 | USDJPY | https://api.maatsii.com/c97.jpg | 11 FX JPY & Other | USDJPY, 5M
+C114 | 6C1! | https://api.maatsii.com/c114.jpg | 11 FX JPY & Other | 6C1!, 1H
+
+# Group 07 FI Long-Term - 7 charts
+
+C38 | ZB1! | https://api.maatsii.com/c38.jpg | 07 FI Long-Term | ZB1!, 1H
+C57 | ZB1! | https://api.maatsii.com/c57.jpg | 07 FI Long-Term | ZB1!, 15M
+C59 | ZB1! | https://api.maatsii.com/c59.jpg | 07 FI Long-Term | ZB1!, 4H
+C65 | UB1! | https://api.maatsii.com/c65.jpg | 07 FI Long-Term | UB1!, 1H
+C66 | UB1! | https://api.maatsii.com/c66.jpg | 07 FI Long-Term | UB1!, 4H
+C109 | UB1! | https://api.maatsii.com/c109.jpg | 07 FI Long-Term | UB1!, 15M
+C111 | ZB1! | https://api.maatsii.com/c111.jpg | 07 FI Long-Term | ZB1!, 1D
+
+# Group 24 Market Breadth - 4 charts
+
+C45 | GS/JPM/XLF | https://api.maatsii.com/c45.jpg | 24 Market Breadth | GS/JPM/XLF, 4H
+C129 | SPLV/SPHB | https://api.maatsii.com/c129.jpg | 24 Market Breadth | SPLV/SPHB, 1H
+C130 | XLF/XLK | https://api.maatsii.com/c130.jpg | 24 Market Breadth | XLF/XLK, 1H
+C131 | SPY/XLE | https://api.maatsii.com/c131.jpg | 24 Market Breadth | SPY/XLE, 1H
+
+# Group 03 YM - 6 charts
+
+C49 | YM1! | https://api.maatsii.com/c49.jpg | 03 YM | YM1!, 100T
+C50 | YM1! | https://api.maatsii.com/c50.jpg | 03 YM | YM1!, 1000T
+C51 | YM1! | https://api.maatsii.com/c51.jpg | 03 YM | YM1!, 15M
+C52 | YM1! | https://api.maatsii.com/c52.jpg | 03 YM | YM1!, 1H
+C105 | YM1! | https://api.maatsii.com/c105.jpg | 03 YM | YM1!, 1M
+C106 | YM1! | https://api.maatsii.com/c106.jpg | 03 YM | YM1!, 4H
+
+# Group 04 RTY & Index Spreads - 10 charts
+
+C53 | RTY1! | https://api.maatsii.com/c53.jpg | 04 RTY & Index Spreads | RTY1!, 100T
+C54 | RTY1! | https://api.maatsii.com/c54.jpg | 04 RTY & Index Spreads | RTY1!, 1000T
+C55 | RTY1! | https://api.maatsii.com/c55.jpg | 04 RTY & Index Spreads | RTY1!, 15M
+C56 | RTY1! | https://api.maatsii.com/c56.jpg | 04 RTY & Index Spreads | RTY1!, 1H
+C99 | RTY1!/ES1! | https://api.maatsii.com/c99.jpg | 04 RTY & Index Spreads | RTY1!/ES1!, 15M
+C100 | YM1!/ES1! | https://api.maatsii.com/c100.jpg | 04 RTY & Index Spreads | YM1!/ES1!, 15M
+C107 | RTY1! | https://api.maatsii.com/c107.jpg | 04 RTY & Index Spreads | RTY1!, 1M
+C108 | RTY1! | https://api.maatsii.com/c108.jpg | 04 RTY & Index Spreads | RTY1!, 4H
+C162 | ES1!/YM1! | https://api.maatsii.com/c162.jpg | 04 RTY & Index Spreads | ES1!/YM1!, 5M
+C163 | YM1!/RTY1! | https://api.maatsii.com/c163.jpg | 04 RTY & Index Spreads | YM1!/RTY1!, 5M
+
+# Group 06 FI 10-Year - 5 charts
+
+C60 | ZN1! | https://api.maatsii.com/c60.jpg | 06 FI 10-Year | ZN1!, 15M
+C61 | ZN1! | https://api.maatsii.com/c61.jpg | 06 FI 10-Year | ZN1!, 1H
+C62 | ZN1! | https://api.maatsii.com/c62.jpg | 06 FI 10-Year | ZN1!, 4H
+C101 | ZN1!/UB1! | https://api.maatsii.com/c101.jpg | 06 FI 10-Year | ZN1!/UB1!, 1H
+C110 | ZN1! | https://api.maatsii.com/c110.jpg | 06 FI 10-Year | ZN1!, 1D
+
+# Group 05 FI Short-Term - 3 charts
+
+C63 | ZF1! | https://api.maatsii.com/c63.jpg | 05 FI Short-Term | ZF1!, 15M
+C64 | ZF1! | https://api.maatsii.com/c64.jpg | 05 FI Short-Term | ZF1!, 1H
+C112 | ZF1! | https://api.maatsii.com/c112.jpg | 05 FI Short-Term | ZF1!, 4H
+
+# Group 13 Crypto BTC - 8 charts
+
+C67 | BTCUSD | https://api.maatsii.com/c67.jpg | 13 Crypto BTC | BTCUSD, 1M
+C68 | BTCUSD | https://api.maatsii.com/c68.jpg | 13 Crypto BTC | BTCUSD, 5M
+C69 | BTCUSD | https://api.maatsii.com/c69.jpg | 13 Crypto BTC | BTCUSD, 1H
+C70 | BTCUSD | https://api.maatsii.com/c70.jpg | 13 Crypto BTC | BTCUSD, 4H
+C71 | BTCUSD | https://api.maatsii.com/c71.jpg | 13 Crypto BTC | BTCUSD, 1D
+C118 | BTCUSD | https://api.maatsii.com/c118.jpg | 13 Crypto BTC | BTCUSD, 1000T
+C120 | BTC.D | https://api.maatsii.com/c120.jpg | 13 Crypto BTC | BTC.D, 1H
+C173 | BTC.D/TOTAL | https://api.maatsii.com/c173.jpg | 13 Crypto BTC | BTC.D/TOTAL, 1D
+
+# Group 14 Crypto ETH - 8 charts
+
+C72 | ETHUSD | https://api.maatsii.com/c72.jpg | 14 Crypto ETH | ETHUSD, 1M
+C73 | ETHUSD | https://api.maatsii.com/c73.jpg | 14 Crypto ETH | ETHUSD, 5M
+C74 | ETHUSD | https://api.maatsii.com/c74.jpg | 14 Crypto ETH | ETHUSD, 1H
+C75 | ETHUSD | https://api.maatsii.com/c75.jpg | 14 Crypto ETH | ETHUSD, 4H
+C76 | ETHUSD | https://api.maatsii.com/c76.jpg | 14 Crypto ETH | ETHUSD, 1D
+C98 | ETHBTC | https://api.maatsii.com/c98.jpg | 14 Crypto ETH | ETHBTC, 15M
+C119 | ETHUSD | https://api.maatsii.com/c119.jpg | 14 Crypto ETH | ETHUSD, 1000T
+C169 | ETHBTC | https://api.maatsii.com/c169.jpg | 14 Crypto ETH | ETHBTC, 5M
+
+# Group 09 Dollar & DXY - 13 charts
+
+C77 | DXY | https://api.maatsii.com/c77.jpg | 09 Dollar & DXY | DXY, 15M
+C78 | DXY | https://api.maatsii.com/c78.jpg | 09 Dollar & DXY | DXY, 1H
+C79 | DXY | https://api.maatsii.com/c79.jpg | 09 Dollar & DXY | DXY, 1D
+C80 | DX1! | https://api.maatsii.com/c80.jpg | 09 Dollar & DXY | DX1!, 15M
+C81 | DX1! | https://api.maatsii.com/c81.jpg | 09 Dollar & DXY | DX1!, 1H
+C102 | DXY/ES1! | https://api.maatsii.com/c102.jpg | 09 Dollar & DXY | DXY/ES1!, 30M
+C103 | DXY/NQ1! | https://api.maatsii.com/c103.jpg | 09 Dollar & DXY | DXY/NQ1!, 30M
+C104 | DXY/6E1!/6J1!/6B1!/6A1! | https://api.maatsii.com/c104.jpg | 09 Dollar & DXY | DXY/6E1!/6J1!/6B1!/6A1!, 1D
+C122 | DX1! | https://api.maatsii.com/c122.jpg | 09 Dollar & DXY | DX1!, 4H
+C144 | DXY/CL1! | https://api.maatsii.com/c144.jpg | 09 Dollar & DXY | DXY/CL1!, 1H
+C145 | DXY/GC1! | https://api.maatsii.com/c145.jpg | 09 Dollar & DXY | DXY/GC1!, 1H
+C146 | DXY/EEM | https://api.maatsii.com/c146.jpg | 09 Dollar & DXY | DXY/EEM, 1D
+C147 | DXY/BTCUSD | https://api.maatsii.com/c147.jpg | 09 Dollar & DXY | DXY/BTCUSD, 1H
+
+# Group 10 FX EUR & GBP - 9 charts
+
+C82 | 6E1 | https://api.maatsii.com/c82.jpg | 10 FX EUR & GBP | 6E1, 15M
+C83 | 6E1 | https://api.maatsii.com/c83.jpg | 10 FX EUR & GBP | 6E1, 1H
+C84 | 6E1 | https://api.maatsii.com/c84.jpg | 10 FX EUR & GBP | 6E1, 1D
+C85 | 6B1 | https://api.maatsii.com/c85.jpg | 10 FX EUR & GBP | 6B1, 15M
+C86 | 6B1 | https://api.maatsii.com/c86.jpg | 10 FX EUR & GBP | 6B1, 1H
+C91 | EURUSD | https://api.maatsii.com/c91.jpg | 10 FX EUR & GBP | EURUSD, 5M
+C92 | EURUSD | https://api.maatsii.com/c92.jpg | 10 FX EUR & GBP | EURUSD, 1H
+C93 | GBPUSD | https://api.maatsii.com/c93.jpg | 10 FX EUR & GBP | GBPUSD, 5M
+C94 | GBPUSD | https://api.maatsii.com/c94.jpg | 10 FX EUR & GBP | GBPUSD, 1H
+
+# Group 12 FX Crosses - 5 charts
+
+C115 | 6S1! | https://api.maatsii.com/c115.jpg | 12 FX Crosses | 6S1!, 1H
+C116 | USDCAD | https://api.maatsii.com/c116.jpg | 12 FX Crosses | USDCAD, 1H
+C117 | USDCHF | https://api.maatsii.com/c117.jpg | 12 FX Crosses | USDCHF, 1H
+C166 | AUDJPY | https://api.maatsii.com/c166.jpg | 12 FX Crosses | AUDJPY, 5M
+C167 | EURJPY/USDJPY | https://api.maatsii.com/c167.jpg | 12 FX Crosses | EURJPY/USDJPY, 1H
+
+# Group 22 High-Beta & Speculative - 10 charts
+
+C128 | SPY/SMH | https://api.maatsii.com/c128.jpg | 22 High-Beta & Speculative | SPY/SMH, 5M
+C179 | PLTR | https://api.maatsii.com/c179.jpg | 22 High-Beta & Speculative | PLTR, 1H
+C180 | MSTR | https://api.maatsii.com/c180.jpg | 22 High-Beta & Speculative | MSTR, 1H
+C181 | SOFI | https://api.maatsii.com/c181.jpg | 22 High-Beta & Speculative | SOFI, 1H
+C182 | NIO | https://api.maatsii.com/c182.jpg | 22 High-Beta & Speculative | NIO, 1H
+C188 | RGTI | https://api.maatsii.com/c188.jpg | 22 High-Beta & Speculative | RGTI, 1H
+C192 | QQQ/IWM | https://api.maatsii.com/c192.jpg | 22 High-Beta & Speculative | QQQ/IWM, 1H
+C193 | HOOD | https://api.maatsii.com/c193.jpg | 22 High-Beta & Speculative | HOOD, 1H
+C194 | OPEN | https://api.maatsii.com/c194.jpg | 22 High-Beta & Speculative | OPEN, 1H
+C200 | CRWV | https://api.maatsii.com/c200.jpg | 22 High-Beta & Speculative | CRWV, 1H
+
+# Group 18 Metals & Agriculture - 7 charts
+
+C152 | GC1!/SI1! | https://api.maatsii.com/c152.jpg | 18 Metals & Agriculture | GC1!/SI1!, 1D
+C153 | HG1!/GC1! | https://api.maatsii.com/c153.jpg | 18 Metals & Agriculture | HG1!/GC1!, 1H
+C154 | ZS1!/ZC1! | https://api.maatsii.com/c154.jpg | 18 Metals & Agriculture | ZS1!/ZC1!, 1D
+C155 | ZW1!/ZC1! | https://api.maatsii.com/c155.jpg | 18 Metals & Agriculture | ZW1!/ZC1!, 1D
+C156 | ZC1!/ZC2! | https://api.maatsii.com/c156.jpg | 18 Metals & Agriculture | ZC1!/ZC2!, 1H
+C157 | ZS1!/ZS2! | https://api.maatsii.com/c157.jpg | 18 Metals & Agriculture | ZS1!/ZS2!, 1H
+C174 | HG1!/ALI1! | https://api.maatsii.com/c174.jpg | 18 Metals & Agriculture | HG1!/ALI1!, 1H
+
+# Group 15 Crypto Market & Alts - 4 charts
+
+C121 | TOTAL2 | https://api.maatsii.com/c121.jpg | 15 Crypto Market & Alts | TOTAL2, 4H
+C170 | SOL/BTC | https://api.maatsii.com/c170.jpg | 15 Crypto Market & Alts | SOL/BTC, 5M
+C171 | TOTAL3/TOTAL2 | https://api.maatsii.com/c171.jpg | 15 Crypto Market & Alts | TOTAL3/TOTAL2, 1D
+C172 | TOTAL2/TOTAL | https://api.maatsii.com/c172.jpg | 15 Crypto Market & Alts | TOTAL2/TOTAL, 1D

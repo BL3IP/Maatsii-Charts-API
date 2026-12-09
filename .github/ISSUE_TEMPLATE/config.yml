@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Email
+    url: mailto:hello@maatsii.com
+    about: Private questions and security reports
+  - name: Connector setup
+    url: https://github.com/BL3IP/maatsii-mcp
+    about: MCP client setup lives in the maatsii-mcp repository

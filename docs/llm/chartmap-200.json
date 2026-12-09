@@ -1,1202 +1,1202 @@
 {
   "c1": {
-    "symbol": "NQ",
-    "timeframe": "100T",
-    "ticker": "NQ_100T",
-    "group": "01 NQ"
+    "symbol": "NQ1!",
+    "interval": "100T",
+    "group": "01 NQ",
+    "url": "https://api.maatsii.com/c1.jpg"
   },
   "c2": {
-    "symbol": "NQ",
-    "timeframe": "1000T",
-    "ticker": "NQ_1000T",
-    "group": "01 NQ"
+    "symbol": "NQ1!",
+    "interval": "1000T",
+    "group": "01 NQ",
+    "url": "https://api.maatsii.com/c2.jpg"
   },
   "c3": {
-    "symbol": "NQ",
-    "timeframe": "1M",
-    "ticker": "NQ_1M",
-    "group": "01 NQ"
+    "symbol": "NQ1!",
+    "interval": "1M",
+    "group": "01 NQ",
+    "url": "https://api.maatsii.com/c3.jpg"
   },
   "c4": {
-    "symbol": "NQ",
-    "timeframe": "15M",
-    "ticker": "NQ_15M",
-    "group": "01 NQ"
+    "symbol": "NQ1!",
+    "interval": "15M",
+    "group": "01 NQ",
+    "url": "https://api.maatsii.com/c4.jpg"
   },
   "c5": {
-    "symbol": "NQ",
-    "timeframe": "1H",
-    "ticker": "NQ_1H",
-    "group": "01 NQ"
+    "symbol": "NQ1!",
+    "interval": "1H",
+    "group": "01 NQ",
+    "url": "https://api.maatsii.com/c5.jpg"
   },
   "c6": {
-    "symbol": "NQ",
-    "timeframe": "4H",
-    "ticker": "NQ_4H",
-    "group": "01 NQ"
+    "symbol": "NQ1!",
+    "interval": "4H",
+    "group": "01 NQ",
+    "url": "https://api.maatsii.com/c6.jpg"
   },
   "c7": {
-    "symbol": "ES",
-    "timeframe": "100T",
-    "ticker": "ES_100T",
-    "group": "02 ES"
+    "symbol": "ES1!",
+    "interval": "100T",
+    "group": "02 ES",
+    "url": "https://api.maatsii.com/c7.jpg"
   },
   "c8": {
-    "symbol": "ES",
-    "timeframe": "1000T",
-    "ticker": "ES_1000T",
-    "group": "02 ES"
+    "symbol": "ES1!",
+    "interval": "1000T",
+    "group": "02 ES",
+    "url": "https://api.maatsii.com/c8.jpg"
   },
   "c9": {
-    "symbol": "ES",
-    "timeframe": "1M",
-    "ticker": "ES_1M",
-    "group": "02 ES"
+    "symbol": "ES1!",
+    "interval": "1M",
+    "group": "02 ES",
+    "url": "https://api.maatsii.com/c9.jpg"
   },
   "c10": {
-    "symbol": "ES",
-    "timeframe": "15M",
-    "ticker": "ES_15M",
-    "group": "02 ES"
+    "symbol": "ES1!",
+    "interval": "15M",
+    "group": "02 ES",
+    "url": "https://api.maatsii.com/c10.jpg"
   },
   "c11": {
-    "symbol": "ES",
-    "timeframe": "1H",
-    "ticker": "ES_1H",
-    "group": "02 ES"
+    "symbol": "ES1!",
+    "interval": "1H",
+    "group": "02 ES",
+    "url": "https://api.maatsii.com/c11.jpg"
   },
   "c12": {
-    "symbol": "ES",
-    "timeframe": "4H",
-    "ticker": "ES_4H",
-    "group": "02 ES"
+    "symbol": "ES1!",
+    "interval": "4H",
+    "group": "02 ES",
+    "url": "https://api.maatsii.com/c12.jpg"
   },
   "c13": {
-    "symbol": "GC",
-    "timeframe": "15M",
-    "ticker": "GC_15M",
-    "group": "20 GC"
+    "symbol": "GC1!",
+    "interval": "15M",
+    "group": "16 Gold",
+    "url": "https://api.maatsii.com/c13.jpg"
   },
   "c14": {
-    "symbol": "GC",
-    "timeframe": "1H",
-    "ticker": "GC_1H",
-    "group": "20 GC"
+    "symbol": "GC1!",
+    "interval": "1H",
+    "group": "16 Gold",
+    "url": "https://api.maatsii.com/c14.jpg"
   },
   "c15": {
-    "symbol": "CL",
-    "timeframe": "1M",
-    "ticker": "CL_1M",
-    "group": "21 CL"
+    "symbol": "CL1!",
+    "interval": "1M",
+    "group": "17 Energy",
+    "url": "https://api.maatsii.com/c15.jpg"
   },
   "c16": {
-    "symbol": "CL",
-    "timeframe": "15M",
-    "ticker": "CL_15M",
-    "group": "21 CL"
+    "symbol": "CL1!",
+    "interval": "15M",
+    "group": "17 Energy",
+    "url": "https://api.maatsii.com/c16.jpg"
   },
   "c17": {
-    "symbol": "CL",
-    "timeframe": "30M",
-    "ticker": "CL_30M",
-    "group": "21 CL"
+    "symbol": "CL1!",
+    "interval": "30M",
+    "group": "17 Energy",
+    "url": "https://api.maatsii.com/c17.jpg"
   },
   "c18": {
-    "symbol": "CL",
-    "timeframe": "1H",
-    "ticker": "CL_1H",
-    "group": "21 CL"
+    "symbol": "CL1!",
+    "interval": "1H",
+    "group": "17 Energy",
+    "url": "https://api.maatsii.com/c18.jpg"
   },
   "c19": {
-    "symbol": "CL",
-    "timeframe": "4H",
-    "ticker": "CL_4H",
-    "group": "21 CL"
+    "symbol": "CL1!",
+    "interval": "4H",
+    "group": "17 Energy",
+    "url": "https://api.maatsii.com/c19.jpg"
   },
   "c20": {
-    "symbol": "CL",
-    "timeframe": "6H",
-    "ticker": "CL_6H",
-    "group": "21 CL"
+    "symbol": "CL1!",
+    "interval": "6H",
+    "group": "17 Energy",
+    "url": "https://api.maatsii.com/c20.jpg"
   },
   "c21": {
-    "symbol": "CL",
-    "timeframe": "1D",
-    "ticker": "CL_1D",
-    "group": "21 CL"
+    "symbol": "CL1!",
+    "interval": "1D",
+    "group": "17 Energy",
+    "url": "https://api.maatsii.com/c21.jpg"
   },
   "c22": {
     "symbol": "TIP/US10Y",
-    "timeframe": "1D",
-    "ticker": "TIP_US10Y_1D",
-    "group": "25 Macro"
+    "interval": "1D",
+    "group": "08 Yield Curve & Credit",
+    "url": "https://api.maatsii.com/c22.jpg"
   },
   "c23": {
     "symbol": "TLT/LQD",
-    "timeframe": "1D",
-    "ticker": "TLT_LQD_1D",
-    "group": "09 Credit"
+    "interval": "1D",
+    "group": "08 Yield Curve & Credit",
+    "url": "https://api.maatsii.com/c23.jpg"
   },
   "c24": {
-    "symbol": "GC",
-    "timeframe": "1M",
-    "ticker": "GC_1M",
-    "group": "20 GC"
+    "symbol": "GC1!",
+    "interval": "1M",
+    "group": "16 Gold",
+    "url": "https://api.maatsii.com/c24.jpg"
   },
   "c25": {
     "symbol": "MOVE",
-    "timeframe": "1D",
-    "ticker": "MOVE_1D",
-    "group": "35 Volatility"
+    "interval": "1D",
+    "group": "23 Volatility",
+    "url": "https://api.maatsii.com/c25.jpg"
   },
   "c26": {
     "symbol": "EWG/DAX",
-    "timeframe": "10M",
-    "ticker": "EWG_DAX_10M",
-    "group": "27 Global"
+    "interval": "10M",
+    "group": "25 Global & Macro",
+    "url": "https://api.maatsii.com/c26.jpg"
   },
   "c27": {
     "symbol": "FXI/BTCUSD",
-    "timeframe": "15M",
-    "ticker": "FXI_BTCUSD_15M",
-    "group": "27 Global"
+    "interval": "15M",
+    "group": "25 Global & Macro",
+    "url": "https://api.maatsii.com/c27.jpg"
   },
   "c28": {
     "symbol": "TIP/DXY",
-    "timeframe": "1D",
-    "ticker": "TIP_DXY_1D",
-    "group": "25 Macro"
+    "interval": "1D",
+    "group": "08 Yield Curve & Credit",
+    "url": "https://api.maatsii.com/c28.jpg"
   },
   "c29": {
     "symbol": "VIX",
-    "timeframe": "4H",
-    "ticker": "VIX_4H",
-    "group": "35 Volatility"
+    "interval": "4H",
+    "group": "23 Volatility",
+    "url": "https://api.maatsii.com/c29.jpg"
   },
   "c30": {
     "symbol": "TNX",
-    "timeframe": "1H",
-    "ticker": "TNX_1H",
-    "group": "08 Curve"
+    "interval": "1H",
+    "group": "08 Yield Curve & Credit",
+    "url": "https://api.maatsii.com/c30.jpg"
   },
   "c31": {
     "symbol": "XLK",
-    "timeframe": "1H",
-    "ticker": "XLK_1H",
-    "group": "31 MegaCap FAANG"
+    "interval": "1H",
+    "group": "21 Mega-Cap Tech",
+    "url": "https://api.maatsii.com/c31.jpg"
   },
   "c32": {
     "symbol": "SOXX/SMH",
-    "timeframe": "1H",
-    "ticker": "SOXX_SMH_1H",
-    "group": "30 Semis"
+    "interval": "1H",
+    "group": "20 Semiconductors",
+    "url": "https://api.maatsii.com/c32.jpg"
   },
   "c33": {
     "symbol": "VIX",
-    "timeframe": "15M",
-    "ticker": "VIX_15M",
-    "group": "35 Volatility"
+    "interval": "15M",
+    "group": "23 Volatility",
+    "url": "https://api.maatsii.com/c33.jpg"
   },
   "c34": {
     "symbol": "SPYG/SPYV",
-    "timeframe": "1H",
-    "ticker": "SPYG_SPYV_1H",
-    "group": "28 ETF Rotation"
+    "interval": "1H",
+    "group": "19 ETFs & Rotation",
+    "url": "https://api.maatsii.com/c34.jpg"
   },
   "c35": {
     "symbol": "LQD/IEF",
-    "timeframe": "10M",
-    "ticker": "LQD_IEF_10M",
-    "group": "09 Credit"
+    "interval": "10M",
+    "group": "08 Yield Curve & Credit",
+    "url": "https://api.maatsii.com/c35.jpg"
   },
   "c36": {
     "symbol": "USDJPY",
-    "timeframe": "1000T",
-    "ticker": "USDJPY_1000T",
-    "group": "12 FX JPY"
+    "interval": "1000T",
+    "group": "11 FX JPY & Other",
+    "url": "https://api.maatsii.com/c36.jpg"
   },
   "c37": {
     "symbol": "HYG",
-    "timeframe": "4H",
-    "ticker": "HYG_4H",
-    "group": "09 Credit"
+    "interval": "4H",
+    "group": "08 Yield Curve & Credit",
+    "url": "https://api.maatsii.com/c37.jpg"
   },
   "c38": {
-    "symbol": "ZB",
-    "timeframe": "1H",
-    "ticker": "ZB_1H",
-    "group": "25 Macro"
+    "symbol": "ZB1!",
+    "interval": "1H",
+    "group": "07 FI Long-Term",
+    "url": "https://api.maatsii.com/c38.jpg"
   },
   "c39": {
-    "symbol": "NVDA/NQ1",
-    "timeframe": "3M",
-    "ticker": "NVDA_NQ1_3M",
-    "group": "31 MegaCap FAANG"
+    "symbol": "NVDA/NQ1!",
+    "interval": "3M",
+    "group": "20 Semiconductors",
+    "url": "https://api.maatsii.com/c39.jpg"
   },
   "c40": {
     "symbol": "JNK/HYG",
-    "timeframe": "1H",
-    "ticker": "JNK_HYG_1H",
-    "group": "09 Credit"
+    "interval": "1H",
+    "group": "08 Yield Curve & Credit",
+    "url": "https://api.maatsii.com/c40.jpg"
   },
   "c41": {
-    "symbol": "NVDA/ES1",
-    "timeframe": "30M",
-    "ticker": "NVDA_ES1_30M",
-    "group": "31 MegaCap FAANG"
+    "symbol": "NVDA/ES1!",
+    "interval": "30M",
+    "group": "20 Semiconductors",
+    "url": "https://api.maatsii.com/c41.jpg"
   },
   "c42": {
     "symbol": "SOFR/US02Y",
-    "timeframe": "5M",
-    "ticker": "SOFR_US02Y_5M",
-    "group": "29 ETF Risk"
+    "interval": "5M",
+    "group": "08 Yield Curve & Credit",
+    "url": "https://api.maatsii.com/c42.jpg"
   },
   "c43": {
     "symbol": "XLC/XLK/XLV",
-    "timeframe": "1H",
-    "ticker": "XLC_XLK_XLV_1H",
-    "group": "28 ETF Rotation"
+    "interval": "1H",
+    "group": "19 ETFs & Rotation",
+    "url": "https://api.maatsii.com/c43.jpg"
   },
   "c44": {
     "symbol": "SMCI/NVDA/TSM",
-    "timeframe": "15M",
-    "ticker": "SMCI_NVDA_TSM_15M",
-    "group": "33 AI"
+    "interval": "15M",
+    "group": "20 Semiconductors",
+    "url": "https://api.maatsii.com/c44.jpg"
   },
   "c45": {
     "symbol": "GS/JPM/XLF",
-    "timeframe": "4H",
-    "ticker": "GS_JPM_XLF_4H",
-    "group": "25 Macro"
+    "interval": "4H",
+    "group": "24 Market Breadth",
+    "url": "https://api.maatsii.com/c45.jpg"
   },
   "c46": {
     "symbol": "MOVE/US02Y/US10Y",
-    "timeframe": "1H",
-    "ticker": "MOVE_US02Y_US10Y_1H",
-    "group": "25 Macro"
+    "interval": "1H",
+    "group": "25 Global & Macro",
+    "url": "https://api.maatsii.com/c46.jpg"
   },
   "c47": {
     "symbol": "HYG/TLT/US02Y",
-    "timeframe": "15M",
-    "ticker": "HYG_TLT_US02Y_15M",
-    "group": "09 Credit"
+    "interval": "15M",
+    "group": "08 Yield Curve & Credit",
+    "url": "https://api.maatsii.com/c47.jpg"
   },
   "c48": {
     "symbol": "RSP/SPY/IWM",
-    "timeframe": "30M",
-    "ticker": "RSP_SPY_IWM_30M",
-    "group": "25 Macro"
+    "interval": "30M",
+    "group": "19 ETFs & Rotation",
+    "url": "https://api.maatsii.com/c48.jpg"
   },
   "c49": {
-    "symbol": "YM",
-    "timeframe": "100T",
-    "ticker": "YM_100T",
-    "group": "03 YM"
+    "symbol": "YM1!",
+    "interval": "100T",
+    "group": "03 YM",
+    "url": "https://api.maatsii.com/c49.jpg"
   },
   "c50": {
-    "symbol": "YM",
-    "timeframe": "1000T",
-    "ticker": "YM_1000T",
-    "group": "03 YM"
+    "symbol": "YM1!",
+    "interval": "1000T",
+    "group": "03 YM",
+    "url": "https://api.maatsii.com/c50.jpg"
   },
   "c51": {
-    "symbol": "YM",
-    "timeframe": "15M",
-    "ticker": "YM_15M",
-    "group": "03 YM"
+    "symbol": "YM1!",
+    "interval": "15M",
+    "group": "03 YM",
+    "url": "https://api.maatsii.com/c51.jpg"
   },
   "c52": {
-    "symbol": "YM",
-    "timeframe": "1H",
-    "ticker": "YM_1H",
-    "group": "03 YM"
+    "symbol": "YM1!",
+    "interval": "1H",
+    "group": "03 YM",
+    "url": "https://api.maatsii.com/c52.jpg"
   },
   "c53": {
-    "symbol": "RTY",
-    "timeframe": "100T",
-    "ticker": "RTY_100T",
-    "group": "04 RTY"
+    "symbol": "RTY1!",
+    "interval": "100T",
+    "group": "04 RTY & Index Spreads",
+    "url": "https://api.maatsii.com/c53.jpg"
   },
   "c54": {
-    "symbol": "RTY",
-    "timeframe": "1000T",
-    "ticker": "RTY_1000T",
-    "group": "04 RTY"
+    "symbol": "RTY1!",
+    "interval": "1000T",
+    "group": "04 RTY & Index Spreads",
+    "url": "https://api.maatsii.com/c54.jpg"
   },
   "c55": {
-    "symbol": "RTY",
-    "timeframe": "15M",
-    "ticker": "RTY_15M",
-    "group": "04 RTY"
+    "symbol": "RTY1!",
+    "interval": "15M",
+    "group": "04 RTY & Index Spreads",
+    "url": "https://api.maatsii.com/c55.jpg"
   },
   "c56": {
-    "symbol": "RTY",
-    "timeframe": "1H",
-    "ticker": "RTY_1H",
-    "group": "04 RTY"
+    "symbol": "RTY1!",
+    "interval": "1H",
+    "group": "04 RTY & Index Spreads",
+    "url": "https://api.maatsii.com/c56.jpg"
   },
   "c57": {
-    "symbol": "ZB",
-    "timeframe": "15M",
-    "ticker": "ZB_15M",
-    "group": "07 Bonds Long-Term"
+    "symbol": "ZB1!",
+    "interval": "15M",
+    "group": "07 FI Long-Term",
+    "url": "https://api.maatsii.com/c57.jpg"
   },
   "c58": {
-    "symbol": "GC",
-    "timeframe": "100T",
-    "ticker": "GC_100T",
-    "group": "20 GC"
+    "symbol": "GC1!",
+    "interval": "100T",
+    "group": "16 Gold",
+    "url": "https://api.maatsii.com/c58.jpg"
   },
   "c59": {
-    "symbol": "ZB",
-    "timeframe": "4H",
-    "ticker": "ZB_4H",
-    "group": "07 Bonds Long-Term"
+    "symbol": "ZB1!",
+    "interval": "4H",
+    "group": "07 FI Long-Term",
+    "url": "https://api.maatsii.com/c59.jpg"
   },
   "c60": {
-    "symbol": "ZN",
-    "timeframe": "15M",
-    "ticker": "ZN_15M",
-    "group": "06 Bonds Mid-Term"
+    "symbol": "ZN1!",
+    "interval": "15M",
+    "group": "06 FI 10-Year",
+    "url": "https://api.maatsii.com/c60.jpg"
   },
   "c61": {
-    "symbol": "ZN",
-    "timeframe": "1H",
-    "ticker": "ZN_1H",
-    "group": "06 Bonds Mid-Term"
+    "symbol": "ZN1!",
+    "interval": "1H",
+    "group": "06 FI 10-Year",
+    "url": "https://api.maatsii.com/c61.jpg"
   },
   "c62": {
-    "symbol": "ZN",
-    "timeframe": "4H",
-    "ticker": "ZN_4H",
-    "group": "06 Bonds Mid-Term"
+    "symbol": "ZN1!",
+    "interval": "4H",
+    "group": "06 FI 10-Year",
+    "url": "https://api.maatsii.com/c62.jpg"
   },
   "c63": {
-    "symbol": "ZF",
-    "timeframe": "15M",
-    "ticker": "ZF_15M",
-    "group": "05 Bonds Short-Term"
+    "symbol": "ZF1!",
+    "interval": "15M",
+    "group": "05 FI Short-Term",
+    "url": "https://api.maatsii.com/c63.jpg"
   },
   "c64": {
-    "symbol": "ZF",
-    "timeframe": "1H",
-    "ticker": "ZF_1H",
-    "group": "05 Bonds Short-Term"
+    "symbol": "ZF1!",
+    "interval": "1H",
+    "group": "05 FI Short-Term",
+    "url": "https://api.maatsii.com/c64.jpg"
   },
   "c65": {
-    "symbol": "UB",
-    "timeframe": "1H",
-    "ticker": "UB1_1H",
-    "group": "07 Bonds Long-Term"
+    "symbol": "UB1!",
+    "interval": "1H",
+    "group": "07 FI Long-Term",
+    "url": "https://api.maatsii.com/c65.jpg"
   },
   "c66": {
-    "symbol": "UB",
-    "timeframe": "4H",
-    "ticker": "UB1_4H",
-    "group": "07 Bonds Long-Term"
+    "symbol": "UB1!",
+    "interval": "4H",
+    "group": "07 FI Long-Term",
+    "url": "https://api.maatsii.com/c66.jpg"
   },
   "c67": {
     "symbol": "BTCUSD",
-    "timeframe": "1M",
-    "ticker": "BTCUSD_1M",
-    "group": "16 Crypto BTC"
+    "interval": "1M",
+    "group": "13 Crypto BTC",
+    "url": "https://api.maatsii.com/c67.jpg"
   },
   "c68": {
     "symbol": "BTCUSD",
-    "timeframe": "5M",
-    "ticker": "BTCUSD_5M",
-    "group": "16 Crypto BTC"
+    "interval": "5M",
+    "group": "13 Crypto BTC",
+    "url": "https://api.maatsii.com/c68.jpg"
   },
   "c69": {
     "symbol": "BTCUSD",
-    "timeframe": "1H",
-    "ticker": "BTCUSD_1H",
-    "group": "16 Crypto BTC"
+    "interval": "1H",
+    "group": "13 Crypto BTC",
+    "url": "https://api.maatsii.com/c69.jpg"
   },
   "c70": {
     "symbol": "BTCUSD",
-    "timeframe": "4H",
-    "ticker": "BTCUSD_4H",
-    "group": "16 Crypto BTC"
+    "interval": "4H",
+    "group": "13 Crypto BTC",
+    "url": "https://api.maatsii.com/c70.jpg"
   },
   "c71": {
     "symbol": "BTCUSD",
-    "timeframe": "1D",
-    "ticker": "BTCUSD_1D",
-    "group": "16 Crypto BTC"
+    "interval": "1D",
+    "group": "13 Crypto BTC",
+    "url": "https://api.maatsii.com/c71.jpg"
   },
   "c72": {
     "symbol": "ETHUSD",
-    "timeframe": "1M",
-    "ticker": "ETHUSD_1M",
-    "group": "17 Crypto ETH"
+    "interval": "1M",
+    "group": "14 Crypto ETH",
+    "url": "https://api.maatsii.com/c72.jpg"
   },
   "c73": {
     "symbol": "ETHUSD",
-    "timeframe": "5M",
-    "ticker": "ETHUSD_5M",
-    "group": "17 Crypto ETH"
+    "interval": "5M",
+    "group": "14 Crypto ETH",
+    "url": "https://api.maatsii.com/c73.jpg"
   },
   "c74": {
     "symbol": "ETHUSD",
-    "timeframe": "1H",
-    "ticker": "ETHUSD_1H",
-    "group": "17 Crypto ETH"
+    "interval": "1H",
+    "group": "14 Crypto ETH",
+    "url": "https://api.maatsii.com/c74.jpg"
   },
   "c75": {
     "symbol": "ETHUSD",
-    "timeframe": "4H",
-    "ticker": "ETHUSD_4H",
-    "group": "17 Crypto ETH"
+    "interval": "4H",
+    "group": "14 Crypto ETH",
+    "url": "https://api.maatsii.com/c75.jpg"
   },
   "c76": {
     "symbol": "ETHUSD",
-    "timeframe": "1D",
-    "ticker": "ETHUSD_1D",
-    "group": "17 Crypto ETH"
+    "interval": "1D",
+    "group": "14 Crypto ETH",
+    "url": "https://api.maatsii.com/c76.jpg"
   },
   "c77": {
     "symbol": "DXY",
-    "timeframe": "15M",
-    "ticker": "DXY_15M",
-    "group": "10 Dollar"
+    "interval": "15M",
+    "group": "09 Dollar & DXY",
+    "url": "https://api.maatsii.com/c77.jpg"
   },
   "c78": {
     "symbol": "DXY",
-    "timeframe": "1H",
-    "ticker": "DXY_1H",
-    "group": "10 Dollar"
+    "interval": "1H",
+    "group": "09 Dollar & DXY",
+    "url": "https://api.maatsii.com/c78.jpg"
   },
   "c79": {
     "symbol": "DXY",
-    "timeframe": "1D",
-    "ticker": "DXY_1D",
-    "group": "10 Dollar"
+    "interval": "1D",
+    "group": "09 Dollar & DXY",
+    "url": "https://api.maatsii.com/c79.jpg"
   },
   "c80": {
-    "symbol": "DX",
-    "timeframe": "15M",
-    "ticker": "DX1_15M",
-    "group": "10 Dollar"
+    "symbol": "DX1!",
+    "interval": "15M",
+    "group": "09 Dollar & DXY",
+    "url": "https://api.maatsii.com/c80.jpg"
   },
   "c81": {
-    "symbol": "DX",
-    "timeframe": "1H",
-    "ticker": "DX1_1H",
-    "group": "10 Dollar"
+    "symbol": "DX1!",
+    "interval": "1H",
+    "group": "09 Dollar & DXY",
+    "url": "https://api.maatsii.com/c81.jpg"
   },
   "c82": {
     "symbol": "6E1",
-    "timeframe": "15M",
-    "ticker": "6E_15M",
-    "group": "11 FX Majors"
+    "interval": "15M",
+    "group": "10 FX EUR & GBP",
+    "url": "https://api.maatsii.com/c82.jpg"
   },
   "c83": {
     "symbol": "6E1",
-    "timeframe": "1H",
-    "ticker": "6E_1H",
-    "group": "11 FX Majors"
+    "interval": "1H",
+    "group": "10 FX EUR & GBP",
+    "url": "https://api.maatsii.com/c83.jpg"
   },
   "c84": {
     "symbol": "6E1",
-    "timeframe": "1D",
-    "ticker": "6E_1D",
-    "group": "11 FX Majors"
+    "interval": "1D",
+    "group": "10 FX EUR & GBP",
+    "url": "https://api.maatsii.com/c84.jpg"
   },
   "c85": {
     "symbol": "6B1",
-    "timeframe": "15M",
-    "ticker": "6B_15M",
-    "group": "13 FX GBP"
+    "interval": "15M",
+    "group": "10 FX EUR & GBP",
+    "url": "https://api.maatsii.com/c85.jpg"
   },
   "c86": {
     "symbol": "6B1",
-    "timeframe": "1H",
-    "ticker": "6B_1H",
-    "group": "13 FX GBP"
+    "interval": "1H",
+    "group": "10 FX EUR & GBP",
+    "url": "https://api.maatsii.com/c86.jpg"
   },
   "c87": {
     "symbol": "6J1",
-    "timeframe": "15M",
-    "ticker": "6J_15M",
-    "group": "12 FX JPY"
+    "interval": "15M",
+    "group": "11 FX JPY & Other",
+    "url": "https://api.maatsii.com/c87.jpg"
   },
   "c88": {
     "symbol": "6J1",
-    "timeframe": "1H",
-    "ticker": "6J_1H",
-    "group": "12 FX JPY"
+    "interval": "1H",
+    "group": "11 FX JPY & Other",
+    "url": "https://api.maatsii.com/c88.jpg"
   },
   "c89": {
     "symbol": "6A1",
-    "timeframe": "15M",
-    "ticker": "6A_15M",
-    "group": "14 FX Other"
+    "interval": "15M",
+    "group": "11 FX JPY & Other",
+    "url": "https://api.maatsii.com/c89.jpg"
   },
   "c90": {
     "symbol": "6A1",
-    "timeframe": "1H",
-    "ticker": "6A_1H",
-    "group": "14 FX Other"
+    "interval": "1H",
+    "group": "11 FX JPY & Other",
+    "url": "https://api.maatsii.com/c90.jpg"
   },
   "c91": {
     "symbol": "EURUSD",
-    "timeframe": "5M",
-    "ticker": "EURUSD_5M",
-    "group": "11 FX Majors"
+    "interval": "5M",
+    "group": "10 FX EUR & GBP",
+    "url": "https://api.maatsii.com/c91.jpg"
   },
   "c92": {
     "symbol": "EURUSD",
-    "timeframe": "1H",
-    "ticker": "EURUSD_1H",
-    "group": "11 FX Majors"
+    "interval": "1H",
+    "group": "10 FX EUR & GBP",
+    "url": "https://api.maatsii.com/c92.jpg"
   },
   "c93": {
     "symbol": "GBPUSD",
-    "timeframe": "5M",
-    "ticker": "GBPUSD_5M",
-    "group": "13 FX GBP"
+    "interval": "5M",
+    "group": "10 FX EUR & GBP",
+    "url": "https://api.maatsii.com/c93.jpg"
   },
   "c94": {
     "symbol": "GBPUSD",
-    "timeframe": "1H",
-    "ticker": "GBPUSD_1H",
-    "group": "13 FX GBP"
+    "interval": "1H",
+    "group": "10 FX EUR & GBP",
+    "url": "https://api.maatsii.com/c94.jpg"
   },
   "c95": {
     "symbol": "AUDUSD",
-    "timeframe": "5M",
-    "ticker": "AUDUSD_5M",
-    "group": "14 FX Other"
+    "interval": "5M",
+    "group": "11 FX JPY & Other",
+    "url": "https://api.maatsii.com/c95.jpg"
   },
   "c96": {
     "symbol": "AUDUSD",
-    "timeframe": "1H",
-    "ticker": "AUDUSD_1H",
-    "group": "14 FX Other"
+    "interval": "1H",
+    "group": "11 FX JPY & Other",
+    "url": "https://api.maatsii.com/c96.jpg"
   },
   "c97": {
     "symbol": "USDJPY",
-    "timeframe": "5M",
-    "ticker": "USDJPY_5M",
-    "group": "12 FX JPY"
+    "interval": "5M",
+    "group": "11 FX JPY & Other",
+    "url": "https://api.maatsii.com/c97.jpg"
   },
   "c98": {
     "symbol": "ETHBTC",
-    "timeframe": "15M",
-    "ticker": "ETHBTC_15M",
-    "group": "17 Crypto ETH"
+    "interval": "15M",
+    "group": "14 Crypto ETH",
+    "url": "https://api.maatsii.com/c98.jpg"
   },
   "c99": {
-    "symbol": "RTY1!/ES1",
-    "timeframe": "15M",
-    "ticker": "RTY_ES1_15M",
-    "group": "25 Macro"
+    "symbol": "RTY1!/ES1!",
+    "interval": "15M",
+    "group": "04 RTY & Index Spreads",
+    "url": "https://api.maatsii.com/c99.jpg"
   },
   "c100": {
-    "symbol": "YM1!/ES1",
-    "timeframe": "15M",
-    "ticker": "YM_ES1_15M",
-    "group": "25 Macro"
+    "symbol": "YM1!/ES1!",
+    "interval": "15M",
+    "group": "04 RTY & Index Spreads",
+    "url": "https://api.maatsii.com/c100.jpg"
   },
   "c101": {
-    "symbol": "ZN1!/UB1",
-    "timeframe": "1H",
-    "ticker": "ZN_UB1_1H",
-    "group": "06 Bonds Mid-Term"
+    "symbol": "ZN1!/UB1!",
+    "interval": "1H",
+    "group": "06 FI 10-Year",
+    "url": "https://api.maatsii.com/c101.jpg"
   },
   "c102": {
-    "symbol": "DXY/ES1",
-    "timeframe": "30M",
-    "ticker": "DXY_ES1_30M",
-    "group": "10 Dollar"
+    "symbol": "DXY/ES1!",
+    "interval": "30M",
+    "group": "09 Dollar & DXY",
+    "url": "https://api.maatsii.com/c102.jpg"
   },
   "c103": {
-    "symbol": "DXY/NQ1",
-    "timeframe": "30M",
-    "ticker": "DXY_NQ1_30M",
-    "group": "10 Dollar"
+    "symbol": "DXY/NQ1!",
+    "interval": "30M",
+    "group": "09 Dollar & DXY",
+    "url": "https://api.maatsii.com/c103.jpg"
   },
   "c104": {
-    "symbol": "DXY/6E1/6J1/6B1/6A1",
-    "timeframe": "1D",
-    "ticker": "DXY_6E1_6J1_6B1_6A1_1D",
-    "group": "10 Dollar"
+    "symbol": "DXY/6E1!/6J1!/6B1!/6A1!",
+    "interval": "1D",
+    "group": "09 Dollar & DXY",
+    "url": "https://api.maatsii.com/c104.jpg"
   },
   "c105": {
-    "symbol": "YM",
-    "timeframe": "1M",
-    "ticker": "YM_1M",
-    "group": "03 YM"
+    "symbol": "YM1!",
+    "interval": "1M",
+    "group": "03 YM",
+    "url": "https://api.maatsii.com/c105.jpg"
   },
   "c106": {
-    "symbol": "YM",
-    "timeframe": "4H",
-    "ticker": "YM_4H",
-    "group": "03 YM"
+    "symbol": "YM1!",
+    "interval": "4H",
+    "group": "03 YM",
+    "url": "https://api.maatsii.com/c106.jpg"
   },
   "c107": {
-    "symbol": "RTY",
-    "timeframe": "1M",
-    "ticker": "RTY_1M",
-    "group": "04 RTY"
+    "symbol": "RTY1!",
+    "interval": "1M",
+    "group": "04 RTY & Index Spreads",
+    "url": "https://api.maatsii.com/c107.jpg"
   },
   "c108": {
-    "symbol": "RTY",
-    "timeframe": "4H",
-    "ticker": "RTY_4H",
-    "group": "04 RTY"
+    "symbol": "RTY1!",
+    "interval": "4H",
+    "group": "04 RTY & Index Spreads",
+    "url": "https://api.maatsii.com/c108.jpg"
   },
   "c109": {
-    "symbol": "UB",
-    "timeframe": "15M",
-    "ticker": "UB1_15M",
-    "group": "07 Bonds Long-Term"
+    "symbol": "UB1!",
+    "interval": "15M",
+    "group": "07 FI Long-Term",
+    "url": "https://api.maatsii.com/c109.jpg"
   },
   "c110": {
-    "symbol": "ZN",
-    "timeframe": "1D",
-    "ticker": "ZN_1D",
-    "group": "06 Bonds Mid-Term"
+    "symbol": "ZN1!",
+    "interval": "1D",
+    "group": "06 FI 10-Year",
+    "url": "https://api.maatsii.com/c110.jpg"
   },
   "c111": {
-    "symbol": "ZB",
-    "timeframe": "1D",
-    "ticker": "ZB_1D",
-    "group": "07 Bonds Long-Term"
+    "symbol": "ZB1!",
+    "interval": "1D",
+    "group": "07 FI Long-Term",
+    "url": "https://api.maatsii.com/c111.jpg"
   },
   "c112": {
-    "symbol": "ZF",
-    "timeframe": "4H",
-    "ticker": "ZF_4H",
-    "group": "05 Bonds Short-Term"
+    "symbol": "ZF1!",
+    "interval": "4H",
+    "group": "05 FI Short-Term",
+    "url": "https://api.maatsii.com/c112.jpg"
   },
   "c113": {
-    "symbol": "ZF",
-    "timeframe": "4H",
-    "ticker": "ZF_4H",
-    "group": "08 Curve"
+    "symbol": "US10Y",
+    "interval": "1D",
+    "group": "08 Yield Curve & Credit",
+    "url": "https://api.maatsii.com/c113.jpg"
   },
   "c114": {
-    "symbol": "US10Y",
-    "timeframe": "1D",
-    "ticker": "US10Y_1D",
-    "group": "11 FX Majors"
+    "symbol": "6C1!",
+    "interval": "1H",
+    "group": "11 FX JPY & Other",
+    "url": "https://api.maatsii.com/c114.jpg"
   },
   "c115": {
-    "symbol": "6C1",
-    "timeframe": "1H",
-    "ticker": "6C_1H",
-    "group": "14 FX Other"
+    "symbol": "6S1!",
+    "interval": "1H",
+    "group": "12 FX Crosses",
+    "url": "https://api.maatsii.com/c115.jpg"
   },
   "c116": {
-    "symbol": "6S1",
-    "timeframe": "1H",
-    "ticker": "6S_1H",
-    "group": "14 FX Other"
+    "symbol": "USDCAD",
+    "interval": "1H",
+    "group": "12 FX Crosses",
+    "url": "https://api.maatsii.com/c116.jpg"
   },
   "c117": {
-    "symbol": "USDCAD",
-    "timeframe": "1H",
-    "ticker": "USDCAD_1H",
-    "group": "14 FX Other"
+    "symbol": "USDCHF",
+    "interval": "1H",
+    "group": "12 FX Crosses",
+    "url": "https://api.maatsii.com/c117.jpg"
   },
   "c118": {
-    "symbol": "USDCHF",
-    "timeframe": "1H",
-    "ticker": "USDCHF_1H",
-    "group": "14 FX Other"
+    "symbol": "BTCUSD",
+    "interval": "1000T",
+    "group": "13 Crypto BTC",
+    "url": "https://api.maatsii.com/c118.jpg"
   },
   "c119": {
-    "symbol": "BTCUSD",
-    "timeframe": "1000T",
-    "ticker": "BTCUSD_1000T",
-    "group": "16 Crypto BTC"
+    "symbol": "ETHUSD",
+    "interval": "1000T",
+    "group": "14 Crypto ETH",
+    "url": "https://api.maatsii.com/c119.jpg"
   },
   "c120": {
-    "symbol": "ETHUSD",
-    "timeframe": "1000T",
-    "ticker": "ETHUSD_1000T",
-    "group": "17 Crypto ETH"
+    "symbol": "BTC.D",
+    "interval": "1H",
+    "group": "13 Crypto BTC",
+    "url": "https://api.maatsii.com/c120.jpg"
   },
   "c121": {
-    "symbol": "BTC.D",
-    "timeframe": "1H",
-    "ticker": "BTC.D_1H",
-    "group": "19 Crypto Market"
+    "symbol": "TOTAL2",
+    "interval": "4H",
+    "group": "15 Crypto Market & Alts",
+    "url": "https://api.maatsii.com/c121.jpg"
   },
   "c122": {
-    "symbol": "DXY",
-    "timeframe": "4H",
-    "ticker": "DXY1_4H",
-    "group": "11 FX Majors"
+    "symbol": "DX1!",
+    "interval": "4H",
+    "group": "09 Dollar & DXY",
+    "url": "https://api.maatsii.com/c122.jpg"
   },
   "c123": {
-    "symbol": "GC",
-    "timeframe": "1000T",
-    "ticker": "GC_1000T",
-    "group": "20 GC"
+    "symbol": "GC1!",
+    "interval": "1000T",
+    "group": "16 Gold",
+    "url": "https://api.maatsii.com/c123.jpg"
   },
   "c124": {
-    "symbol": "GC",
-    "timeframe": "1000T",
-    "ticker": "GC_1000T",
-    "group": "20 GC"
+    "symbol": "SPY/IWM",
+    "interval": "5M",
+    "group": "19 ETFs & Rotation",
+    "url": "https://api.maatsii.com/c124.jpg"
   },
   "c125": {
-    "symbol": "SPY/IWM",
-    "timeframe": "5M",
-    "ticker": "SPY_IWM_5M",
-    "group": "28 ETF Rotation"
+    "symbol": "SPY/QQQ",
+    "interval": "5M",
+    "group": "19 ETFs & Rotation",
+    "url": "https://api.maatsii.com/c125.jpg"
   },
   "c126": {
-    "symbol": "SPY/QQQ",
-    "timeframe": "5M",
-    "ticker": "SPY_QQQ_5M",
-    "group": "28 ETF Rotation"
+    "symbol": "SPY/RSP",
+    "interval": "5M",
+    "group": "19 ETFs & Rotation",
+    "url": "https://api.maatsii.com/c126.jpg"
   },
   "c127": {
-    "symbol": "SPY/RSP",
-    "timeframe": "5M",
-    "ticker": "SPY_RSP_5M",
-    "group": "28 ETF Rotation"
+    "symbol": "SPY/XLP",
+    "interval": "5M",
+    "group": "19 ETFs & Rotation",
+    "url": "https://api.maatsii.com/c127.jpg"
   },
   "c128": {
-    "symbol": "SPY/XLP",
-    "timeframe": "5M",
-    "ticker": "SPY_XLP_5M",
-    "group": "30 Semis"
+    "symbol": "SPY/SMH",
+    "interval": "5M",
+    "group": "22 High-Beta & Speculative",
+    "url": "https://api.maatsii.com/c128.jpg"
   },
   "c129": {
-    "symbol": "SPY/SMH",
-    "timeframe": "5M",
-    "ticker": "SPY_SMH_5M",
-    "group": "34 High-Beta"
+    "symbol": "SPLV/SPHB",
+    "interval": "1H",
+    "group": "24 Market Breadth",
+    "url": "https://api.maatsii.com/c129.jpg"
   },
   "c130": {
-    "symbol": "SPLV/SPHB",
-    "timeframe": "1H",
-    "ticker": "SPLV_SPHB_1H",
-    "group": "29 ETF Risk"
+    "symbol": "XLF/XLK",
+    "interval": "1H",
+    "group": "24 Market Breadth",
+    "url": "https://api.maatsii.com/c130.jpg"
   },
   "c131": {
-    "symbol": "XLF/XLK",
-    "timeframe": "1H",
-    "ticker": "XLF_XLK_1H",
-    "group": "29 ETF Risk"
+    "symbol": "SPY/XLE",
+    "interval": "1H",
+    "group": "24 Market Breadth",
+    "url": "https://api.maatsii.com/c131.jpg"
   },
   "c132": {
-    "symbol": "SPY/XLE",
-    "timeframe": "1H",
-    "ticker": "SPY_XLE_1H",
-    "group": "29 ETF Risk"
+    "symbol": "HYG/TLT",
+    "interval": "1H",
+    "group": "08 Yield Curve & Credit",
+    "url": "https://api.maatsii.com/c132.jpg"
   },
   "c133": {
-    "symbol": "HYG/TLT",
-    "timeframe": "1H",
-    "ticker": "HYG_TLT_1H",
-    "group": "09 Credit"
+    "symbol": "HYG/IEF",
+    "interval": "1H",
+    "group": "08 Yield Curve & Credit",
+    "url": "https://api.maatsii.com/c133.jpg"
   },
   "c134": {
-    "symbol": "HYG/IEF",
-    "timeframe": "1H",
-    "ticker": "HYG_IEF_1H",
-    "group": "09 Credit"
+    "symbol": "VIX/VIX3M",
+    "interval": "5M",
+    "group": "23 Volatility",
+    "url": "https://api.maatsii.com/c134.jpg"
   },
   "c135": {
-    "symbol": "VIX/VIX3M",
-    "timeframe": "5M",
-    "ticker": "VIX_VIX3M_5M",
-    "group": "35 Volatility"
+    "symbol": "VIX9D/VIX",
+    "interval": "5M",
+    "group": "23 Volatility",
+    "url": "https://api.maatsii.com/c135.jpg"
   },
   "c136": {
-    "symbol": "VIX9D/VIX",
-    "timeframe": "5M",
-    "ticker": "VIX9D_VIX_5M",
-    "group": "35 Volatility"
+    "symbol": "VVIX/VIX",
+    "interval": "1H",
+    "group": "23 Volatility",
+    "url": "https://api.maatsii.com/c136.jpg"
   },
   "c137": {
-    "symbol": "VVIX/VIX",
-    "timeframe": "1H",
-    "ticker": "VVIX_VIX_1H",
-    "group": "35 Volatility"
+    "symbol": "SVIX/VIX",
+    "interval": "1D",
+    "group": "23 Volatility",
+    "url": "https://api.maatsii.com/c137.jpg"
   },
   "c138": {
     "symbol": "UVXY/SVIX",
-    "timeframe": "1H",
-    "ticker": "UVXY_SVIX_1H",
-    "group": "35 Volatility"
+    "interval": "1H",
+    "group": "23 Volatility",
+    "url": "https://api.maatsii.com/c138.jpg"
   },
   "c139": {
     "symbol": "US02Y/US10Y",
-    "timeframe": "1D",
-    "ticker": "US02Y_US10Y_1D",
-    "group": "08 Curve"
+    "interval": "1D",
+    "group": "08 Yield Curve & Credit",
+    "url": "https://api.maatsii.com/c139.jpg"
   },
   "c140": {
     "symbol": "US03M/US10Y",
-    "timeframe": "1D",
-    "ticker": "US03M_US10Y_1D",
-    "group": "08 Curve"
+    "interval": "1D",
+    "group": "08 Yield Curve & Credit",
+    "url": "https://api.maatsii.com/c140.jpg"
   },
   "c141": {
     "symbol": "US10Y/US30Y",
-    "timeframe": "1D",
-    "ticker": "US10Y_US30Y_1D",
-    "group": "08 Curve"
+    "interval": "1D",
+    "group": "08 Yield Curve & Credit",
+    "url": "https://api.maatsii.com/c141.jpg"
   },
   "c142": {
-    "symbol": "US10Y/US30Y",
-    "timeframe": "1D",
-    "ticker": "US10Y_US30Y_1D",
-    "group": "09 Credit"
+    "symbol": "TLT/IEF",
+    "interval": "1H",
+    "group": "08 Yield Curve & Credit",
+    "url": "https://api.maatsii.com/c142.jpg"
   },
   "c143": {
-    "symbol": "TLT/IEF",
-    "timeframe": "1H",
-    "ticker": "TLT_IEF_1H",
-    "group": "09 Credit"
+    "symbol": "HYG/LQD",
+    "interval": "1H",
+    "group": "08 Yield Curve & Credit",
+    "url": "https://api.maatsii.com/c143.jpg"
   },
   "c144": {
-    "symbol": "HYG/LQD",
-    "timeframe": "1H",
-    "ticker": "HYG_LQD_1H",
-    "group": "22 Energy"
+    "symbol": "DXY/CL1!",
+    "interval": "1H",
+    "group": "09 Dollar & DXY",
+    "url": "https://api.maatsii.com/c144.jpg"
   },
   "c145": {
-    "symbol": "DXY/CL1",
-    "timeframe": "1H",
-    "ticker": "DXY_CL1_1H",
-    "group": "20 GC"
+    "symbol": "DXY/GC1!",
+    "interval": "1H",
+    "group": "09 Dollar & DXY",
+    "url": "https://api.maatsii.com/c145.jpg"
   },
   "c146": {
-    "symbol": "DXY/GC1",
-    "timeframe": "1H",
-    "ticker": "DXY_GC1_1H",
-    "group": "27 Global"
+    "symbol": "DXY/EEM",
+    "interval": "1D",
+    "group": "09 Dollar & DXY",
+    "url": "https://api.maatsii.com/c146.jpg"
   },
   "c147": {
-    "symbol": "DXY/EEM",
-    "timeframe": "1D",
-    "ticker": "DXY_EEM_1D",
-    "group": "27 Global"
+    "symbol": "DXY/BTCUSD",
+    "interval": "1H",
+    "group": "09 Dollar & DXY",
+    "url": "https://api.maatsii.com/c147.jpg"
   },
   "c148": {
-    "symbol": "DXY/BTCUSD",
-    "timeframe": "1H",
-    "ticker": "DXY_BTCUSD_1H",
-    "group": "22 Energy"
+    "symbol": "BRN1!/CL1!",
+    "interval": "1H",
+    "group": "17 Energy",
+    "url": "https://api.maatsii.com/c148.jpg"
   },
   "c149": {
-    "symbol": "RB1!/CL1",
-    "timeframe": "1H",
-    "ticker": "RB_CL1_1H",
-    "group": "22 Energy"
+    "symbol": "RB1!/CL1!",
+    "interval": "1H",
+    "group": "17 Energy",
+    "url": "https://api.maatsii.com/c149.jpg"
   },
   "c150": {
-    "symbol": "HO1!/CL",
-    "timeframe": "1H",
-    "ticker": "HO_CL1_1H",
-    "group": "22 Energy"
+    "symbol": "HO1!/CL1!",
+    "interval": "1H",
+    "group": "17 Energy",
+    "url": "https://api.maatsii.com/c150.jpg"
   },
   "c151": {
-    "symbol": "HO1!/CL1",
-    "timeframe": "1H",
-    "ticker": "HO_CL1_1H",
-    "group": "22 Energy"
+    "symbol": "NG1!/CL1!",
+    "interval": "1H",
+    "group": "17 Energy",
+    "url": "https://api.maatsii.com/c151.jpg"
   },
   "c152": {
-    "symbol": "NG1!/CL1",
-    "timeframe": "1H",
-    "ticker": "NG_CL1_1H",
-    "group": "22 Energy"
+    "symbol": "GC1!/SI1!",
+    "interval": "1D",
+    "group": "18 Metals & Agriculture",
+    "url": "https://api.maatsii.com/c152.jpg"
   },
   "c153": {
-    "symbol": "GC1!/SI1",
-    "timeframe": "1D",
-    "ticker": "GC_SI1_1D",
-    "group": "23 Metals"
+    "symbol": "HG1!/GC1!",
+    "interval": "1H",
+    "group": "18 Metals & Agriculture",
+    "url": "https://api.maatsii.com/c153.jpg"
   },
   "c154": {
-    "symbol": "HG1!/GC1",
-    "timeframe": "1H",
-    "ticker": "HG_GC1_1H",
-    "group": "23 Metals"
+    "symbol": "ZS1!/ZC1!",
+    "interval": "1D",
+    "group": "18 Metals & Agriculture",
+    "url": "https://api.maatsii.com/c154.jpg"
   },
   "c155": {
-    "symbol": "ZS1!/ZC1",
-    "timeframe": "1D",
-    "ticker": "ZS1_ZC1_1D",
-    "group": "24 Agriculture"
+    "symbol": "ZW1!/ZC1!",
+    "interval": "1D",
+    "group": "18 Metals & Agriculture",
+    "url": "https://api.maatsii.com/c155.jpg"
   },
   "c156": {
     "symbol": "ZC1!/ZC2!",
-    "timeframe": "1H",
-    "ticker": "ZC1_ZC2_1H",
-    "group": "24 Agriculture"
+    "interval": "1H",
+    "group": "18 Metals & Agriculture",
+    "url": "https://api.maatsii.com/c156.jpg"
   },
   "c157": {
     "symbol": "ZS1!/ZS2!",
-    "timeframe": "1H",
-    "ticker": "ZS1_ZS2_1H",
-    "group": "24 Agriculture"
+    "interval": "1H",
+    "group": "18 Metals & Agriculture",
+    "url": "https://api.maatsii.com/c157.jpg"
   },
   "c158": {
     "symbol": "DEU40/SPX500USD",
-    "timeframe": "1H",
-    "ticker": "DEU40_SPX500USD_1H",
-    "group": "27 Global"
+    "interval": "1H",
+    "group": "25 Global & Macro",
+    "url": "https://api.maatsii.com/c158.jpg"
   },
   "c159": {
     "symbol": "UK100GBP/SPX500USD",
-    "timeframe": "1D",
-    "ticker": "UK100GBP_SPX500USD_1D",
-    "group": "27 Global"
+    "interval": "1D",
+    "group": "25 Global & Macro",
+    "url": "https://api.maatsii.com/c159.jpg"
   },
   "c160": {
     "symbol": "JPN225/SPX500USD",
-    "timeframe": "1H",
-    "ticker": "JPN225_SPX500USD_1H",
-    "group": "27 Global"
+    "interval": "1H",
+    "group": "25 Global & Macro",
+    "url": "https://api.maatsii.com/c160.jpg"
   },
   "c161": {
     "symbol": "HK50/SPX500USD",
-    "timeframe": "1D",
-    "ticker": "HK50_SPX500USD_1D",
-    "group": "27 Global"
+    "interval": "1D",
+    "group": "25 Global & Macro",
+    "url": "https://api.maatsii.com/c161.jpg"
   },
   "c162": {
-    "symbol": "ES1!/YM1",
-    "timeframe": "5M",
-    "ticker": "ES_YM1_5M",
-    "group": "25 Macro"
+    "symbol": "ES1!/YM1!",
+    "interval": "5M",
+    "group": "04 RTY & Index Spreads",
+    "url": "https://api.maatsii.com/c162.jpg"
   },
   "c163": {
-    "symbol": "YM1!/RTY1",
-    "timeframe": "5M",
-    "ticker": "YM_RTY1_5M",
-    "group": "25 Macro"
+    "symbol": "YM1!/RTY1!",
+    "interval": "5M",
+    "group": "04 RTY & Index Spreads",
+    "url": "https://api.maatsii.com/c163.jpg"
   },
   "c164": {
     "symbol": "IWF/IWD",
-    "timeframe": "1D",
-    "ticker": "IWF_IWD_1D",
-    "group": "25 Macro"
+    "interval": "1D",
+    "group": "25 Global & Macro",
+    "url": "https://api.maatsii.com/c164.jpg"
   },
   "c165": {
     "symbol": "SOXX/QQQ",
-    "timeframe": "5M",
-    "ticker": "SOXX_QQQ_5M",
-    "group": "30 Semis"
+    "interval": "5M",
+    "group": "20 Semiconductors",
+    "url": "https://api.maatsii.com/c165.jpg"
   },
   "c166": {
     "symbol": "AUDJPY",
-    "timeframe": "5M",
-    "ticker": "AUDJPY_5M",
-    "group": "15 FX Crosses"
+    "interval": "5M",
+    "group": "12 FX Crosses",
+    "url": "https://api.maatsii.com/c166.jpg"
   },
   "c167": {
     "symbol": "EURJPY/USDJPY",
-    "timeframe": "1H",
-    "ticker": "EURJPY_USDJPY_1H",
-    "group": "15 FX Crosses"
+    "interval": "1H",
+    "group": "12 FX Crosses",
+    "url": "https://api.maatsii.com/c167.jpg"
   },
   "c168": {
     "symbol": "USDJPY/US10Y",
-    "timeframe": "1H",
-    "ticker": "USDJPY_US10Y_1H",
-    "group": "08 Curve"
+    "interval": "1H",
+    "group": "08 Yield Curve & Credit",
+    "url": "https://api.maatsii.com/c168.jpg"
   },
   "c169": {
     "symbol": "ETHBTC",
-    "timeframe": "5M",
-    "ticker": "ETHBTC_5M",
-    "group": "17 Crypto ETH"
+    "interval": "5M",
+    "group": "14 Crypto ETH",
+    "url": "https://api.maatsii.com/c169.jpg"
   },
   "c170": {
     "symbol": "SOL/BTC",
-    "timeframe": "5M",
-    "ticker": "SOL_BTC_5M",
-    "group": "18 Crypto Altcoins"
+    "interval": "5M",
+    "group": "15 Crypto Market & Alts",
+    "url": "https://api.maatsii.com/c170.jpg"
   },
   "c171": {
     "symbol": "TOTAL3/TOTAL2",
-    "timeframe": "1D",
-    "ticker": "TOTAL3_TOTAL2_1D",
-    "group": "19 Crypto Market"
+    "interval": "1D",
+    "group": "15 Crypto Market & Alts",
+    "url": "https://api.maatsii.com/c171.jpg"
   },
   "c172": {
     "symbol": "TOTAL2/TOTAL",
-    "timeframe": "1D",
-    "ticker": "TOTAL2_TOTAL_1D",
-    "group": "19 Crypto Market"
+    "interval": "1D",
+    "group": "15 Crypto Market & Alts",
+    "url": "https://api.maatsii.com/c172.jpg"
   },
   "c173": {
     "symbol": "BTC.D/TOTAL",
-    "timeframe": "1D",
-    "ticker": "BTC.D_TOTAL_1D",
-    "group": "19 Crypto Market"
+    "interval": "1D",
+    "group": "13 Crypto BTC",
+    "url": "https://api.maatsii.com/c173.jpg"
   },
   "c174": {
-    "symbol": "HG1!/ALI1",
-    "timeframe": "1H",
-    "ticker": "HG_ALI1_1H",
-    "group": "23 Metals"
+    "symbol": "HG1!/ALI1!",
+    "interval": "1H",
+    "group": "18 Metals & Agriculture",
+    "url": "https://api.maatsii.com/c174.jpg"
   },
   "c175": {
     "symbol": "NVDA",
-    "timeframe": "1H",
-    "ticker": "NVDA_1H",
-    "group": "31 MegaCap FAANG"
+    "interval": "1H",
+    "group": "21 Mega-Cap Tech",
+    "url": "https://api.maatsii.com/c175.jpg"
   },
   "c176": {
     "symbol": "AAPL",
-    "timeframe": "1H",
-    "ticker": "AAPL_1H",
-    "group": "31 MegaCap FAANG"
+    "interval": "1H",
+    "group": "21 Mega-Cap Tech",
+    "url": "https://api.maatsii.com/c176.jpg"
   },
   "c177": {
     "symbol": "AMZN",
-    "timeframe": "1H",
-    "ticker": "AMZN_1H",
-    "group": "31 MegaCap FAANG"
+    "interval": "1H",
+    "group": "21 Mega-Cap Tech",
+    "url": "https://api.maatsii.com/c177.jpg"
   },
   "c178": {
     "symbol": "INTC",
-    "timeframe": "1H",
-    "ticker": "INTC_1H",
-    "group": "31 MegaCap FAANG"
+    "interval": "1H",
+    "group": "21 Mega-Cap Tech",
+    "url": "https://api.maatsii.com/c178.jpg"
   },
   "c179": {
     "symbol": "PLTR",
-    "timeframe": "1H",
-    "ticker": "PLTR_1H",
-    "group": "33 AI"
+    "interval": "1H",
+    "group": "22 High-Beta & Speculative",
+    "url": "https://api.maatsii.com/c179.jpg"
   },
   "c180": {
     "symbol": "MSTR",
-    "timeframe": "1H",
-    "ticker": "MSTR_1H",
-    "group": "34 High-Beta"
+    "interval": "1H",
+    "group": "22 High-Beta & Speculative",
+    "url": "https://api.maatsii.com/c180.jpg"
   },
   "c181": {
     "symbol": "SOFI",
-    "timeframe": "1H",
-    "ticker": "SOFI_1H",
-    "group": "34 High-Beta"
+    "interval": "1H",
+    "group": "22 High-Beta & Speculative",
+    "url": "https://api.maatsii.com/c181.jpg"
   },
   "c182": {
-    "symbol": "GOOGL",
-    "timeframe": "1H",
-    "ticker": "GOOGL_1H",
-    "group": "34 High-Beta"
+    "symbol": "NIO",
+    "interval": "1H",
+    "group": "22 High-Beta & Speculative",
+    "url": "https://api.maatsii.com/c182.jpg"
   },
   "c183": {
-    "symbol": "META",
-    "timeframe": "1H",
-    "ticker": "META_1H",
-    "group": "31 MegaCap FAANG"
+    "symbol": "GOOGL",
+    "interval": "1H",
+    "group": "21 Mega-Cap Tech",
+    "url": "https://api.maatsii.com/c183.jpg"
   },
   "c184": {
-    "symbol": "AMD",
-    "timeframe": "1H",
-    "ticker": "AMD_1H",
-    "group": "31 MegaCap FAANG"
+    "symbol": "META",
+    "interval": "1H",
+    "group": "21 Mega-Cap Tech",
+    "url": "https://api.maatsii.com/c184.jpg"
   },
   "c185": {
-    "symbol": "PDD",
-    "timeframe": "1H",
-    "ticker": "PDD_1H",
-    "group": "31 MegaCap FAANG"
+    "symbol": "AMD",
+    "interval": "1H",
+    "group": "21 Mega-Cap Tech",
+    "url": "https://api.maatsii.com/c185.jpg"
   },
   "c186": {
-    "symbol": "VIX/VVIX",
-    "timeframe": "1H",
-    "ticker": "VIX_VVIX_1H",
-    "group": "35 Volatility"
+    "symbol": "PDD",
+    "interval": "1H",
+    "group": "21 Mega-Cap Tech",
+    "url": "https://api.maatsii.com/c186.jpg"
   },
   "c187": {
-    "symbol": "RGTI",
-    "timeframe": "1H",
-    "ticker": "RGTI_1H",
-    "group": "34 High-Beta"
+    "symbol": "VIX/VVIX",
+    "interval": "1H",
+    "group": "23 Volatility",
+    "url": "https://api.maatsii.com/c187.jpg"
   },
   "c188": {
-    "symbol": "TNX/FVX.P",
-    "timeframe": "1H",
-    "ticker": "TNX_FVX.P_1H",
-    "group": "33 AI"
+    "symbol": "RGTI",
+    "interval": "1H",
+    "group": "22 High-Beta & Speculative",
+    "url": "https://api.maatsii.com/c188.jpg"
   },
   "c189": {
     "symbol": "TNX/FVX.P",
-    "timeframe": "1H",
-    "ticker": "TNX_FVX.P_1H",
-    "group": "08 Curve"
+    "interval": "1H",
+    "group": "08 Yield Curve & Credit",
+    "url": "https://api.maatsii.com/c189.jpg"
   },
   "c190": {
     "symbol": "FVX.P/IRX.P",
-    "timeframe": "1H",
-    "ticker": "FVX.P_IRX.P_1H",
-    "group": "08 Curve"
+    "interval": "1H",
+    "group": "08 Yield Curve & Credit",
+    "url": "https://api.maatsii.com/c190.jpg"
   },
   "c191": {
     "symbol": "SMCI",
-    "timeframe": "1H",
-    "ticker": "SMCI_1H",
-    "group": "33 AI"
+    "interval": "1H",
+    "group": "20 Semiconductors",
+    "url": "https://api.maatsii.com/c191.jpg"
   },
   "c192": {
     "symbol": "QQQ/IWM",
-    "timeframe": "1H",
-    "ticker": "QQQ_IWM_1H",
-    "group": "34 High-Beta"
+    "interval": "1H",
+    "group": "22 High-Beta & Speculative",
+    "url": "https://api.maatsii.com/c192.jpg"
   },
   "c193": {
     "symbol": "HOOD",
-    "timeframe": "1H",
-    "ticker": "HOOD_1H",
-    "group": "34 High-Beta"
+    "interval": "1H",
+    "group": "22 High-Beta & Speculative",
+    "url": "https://api.maatsii.com/c193.jpg"
   },
   "c194": {
     "symbol": "OPEN",
-    "timeframe": "1H",
-    "ticker": "OPEN_1H",
-    "group": "34 High-Beta"
+    "interval": "1H",
+    "group": "22 High-Beta & Speculative",
+    "url": "https://api.maatsii.com/c194.jpg"
   },
   "c195": {
     "symbol": "MSFT",
-    "timeframe": "1H",
-    "ticker": "MSFT_1H",
-    "group": "31 MegaCap FAANG"
+    "interval": "1H",
+    "group": "21 Mega-Cap Tech",
+    "url": "https://api.maatsii.com/c195.jpg"
   },
   "c196": {
     "symbol": "SPY",
-    "timeframe": "1H",
-    "ticker": "SPY_1H",
-    "group": "28 ETF Rotation"
+    "interval": "1H",
+    "group": "19 ETFs & Rotation",
+    "url": "https://api.maatsii.com/c196.jpg"
   },
   "c197": {
     "symbol": "QQQ",
-    "timeframe": "1H",
-    "ticker": "QQQ_1H",
-    "group": "28 ETF Rotation"
+    "interval": "1H",
+    "group": "19 ETFs & Rotation",
+    "url": "https://api.maatsii.com/c197.jpg"
   },
   "c198": {
     "symbol": "IWM",
-    "timeframe": "1H",
-    "ticker": "IWM_1H",
-    "group": "28 ETF Rotation"
+    "interval": "1H",
+    "group": "19 ETFs & Rotation",
+    "url": "https://api.maatsii.com/c198.jpg"
   },
   "c199": {
     "symbol": "XBI",
-    "timeframe": "1H",
-    "ticker": "XBI_1H",
-    "group": "28 ETF Rotation"
+    "interval": "1H",
+    "group": "19 ETFs & Rotation",
+    "url": "https://api.maatsii.com/c199.jpg"
   },
   "c200": {
     "symbol": "CRWV",
-    "timeframe": "1H",
-    "ticker": "CRWV_1H",
-    "group": "34 High-Beta"
+    "interval": "1H",
+    "group": "22 High-Beta & Speculative",
+    "url": "https://api.maatsii.com/c200.jpg"
   }
 }

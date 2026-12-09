@@ -21,6 +21,7 @@ Homepage = "https://maatsii.com"
 Repository = "https://github.com/BL3IP/Maatsii-Charts-API"
 Issues = "https://github.com/BL3IP/Maatsii-Charts-API/issues"
 Documentation = "https://github.com/BL3IP/Maatsii-Charts-API/tree/main/lemonade"
+Connector = "https://github.com/BL3IP/maatsii-mcp"
 Lemonade = "https://github.com/lemonade-sdk/lemonade"
 
 [tool.setuptools.packages.find]

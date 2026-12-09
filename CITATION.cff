@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use the Maatsii Lemonade analyst, please cite it."
+title: "Maatsii Lemonade vision chart analyst"
+type: software
+version: 0.1.0
+date-released: "2026-12-09"
+authors:
+  - name: "Maatsii, created by BL3 LLC"
+url: "https://maatsii.com"
+repository-code: "https://github.com/BL3IP/Maatsii-Charts-API"
+license: MIT
