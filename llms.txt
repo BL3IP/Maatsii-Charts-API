@@ -1,0 +1,23 @@
+# Maatsii Charts API
+
+> Public chart API docs for AI agents, plus a local AMD Lemonade vision analyst. 200 live annotated chart frames as JPEG. No API key.
+
+## Agent docs
+
+- [Agent guide](https://api.maatsii.com/llms.txt): connector first, read this first
+- [Chart map](https://api.maatsii.com/llm.txt): all 200 charts with symbol, group and interval
+- [OpenAPI](https://api.maatsii.com/openapi.json): direct HTTP reference
+- [Grok schema](https://api.maatsii.com/grok.json)
+- [Claude schema](https://api.maatsii.com/claude.json)
+- [GPT schema](https://api.maatsii.com/gpt.json)
+
+## In this repo
+
+- [README](https://github.com/BL3IP/Maatsii-Charts-API/blob/main/README.md): quickstarts and the files table
+- [Connector chart map](https://github.com/BL3IP/Maatsii-Charts-API/blob/main/docs/llm/chartmap-200.json): symbol, interval, group and url per chart
+- [Lemonade analyst](https://github.com/BL3IP/Maatsii-Charts-API/blob/main/lemonade/README.md): local vision reads with AMD Lemonade
+
+## Connector
+
+- [MCP endpoint](https://mcp.maatsii.com/mcp): streamable HTTP, no auth
+- [Maatsii MCP docs](https://github.com/BL3IP/maatsii-mcp): setup for every client

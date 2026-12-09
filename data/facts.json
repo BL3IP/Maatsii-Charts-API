@@ -1,0 +1,29 @@
+{
+  "as_of": "2026-12-09",
+  "server_name": "maatsii-linreg-connector",
+  "server_version": "1.5.2",
+  "registry_latest": "1.5.2",
+  "tools": 10,
+  "charts": 200,
+  "groups": 25,
+  "tick_charts": 13,
+  "max_timeframe": "1D",
+  "setups": {
+    "total": 64,
+    "fan": 45,
+    "tick": 19
+  },
+  "prompts": 1,
+  "resources": 4,
+  "frame": {
+    "width": 720,
+    "height": 1280,
+    "format": "JPEG"
+  },
+  "frame_age": {
+    "measured": "2026-12-09",
+    "charts": 40,
+    "median_ms": 1194,
+    "p90_ms": 2550
+  }
+}

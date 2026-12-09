@@ -1,39 +1,130 @@
-# Maatsii Chart API for LLMs
+# Maatsii Chart API
 
-Real-time financial chart frames for AI agents and vision models.
+> Real-time financial chart data for AI agents
 
-Base URL: https://api.maatsii.com
-Total Charts: 200
-Groups: 25
+Maatsii provides forensic-grade chart frame data from 200 financial charts across 25 asset groups. This API is designed exclusively for AI agents, LLMs, and automated systems.
 
-## Public Endpoints (No Auth Required)
+## Start Here: MCP Connector
 
-- GET /{id}.jpg?raw=1&cb={unique}   → Direct binary JPEG (c1.jpg through c200.jpg)
-- GET /health
+Use the Maatsii MCP connector. It has everything built in: the chart map, live frames, setups, reading guides and the analysis framework.
 
-**Always use ?raw=1 for direct image data.**
-**Always append a unique ?cb= cachebuster on every request.**
+- Endpoint: https://mcp.maatsii.com/mcp (streamable HTTP, no auth)
+- 10 tools: chart map, groups, frames, setups, guides and the analysis framework
+- Registry name: com.maatsii/linreg
+- Health: https://mcp.maatsii.com/healthz
+- Setup guide for Claude, ChatGPT, Cursor and others: https://maatsii.com/#connect
 
-## Chartmap (Required for Resolution)
+Everything below is a static reference for direct HTTP use.
 
-Load the chartmap to translate requests into canonical Chart IDs:
+## API Access
 
-- Full human-readable map: https://api.maatsii.com/llm.txt
-- Compact machine map: chartmap-200.json (in this directory)
-- Embedded in Grok schema: https://api.maatsii.com/grok.json (see x-chartmap)
+- Authentication: none. No key.
+- Format: REST API with JSON responses, binary JPEG frames
+- Rate limit: none on the frame URLs (c1.jpg through c200.jpg)
 
-## Provider-Optimized Schemas
+## Static Reference Schemas
 
-- Grok (xAI): https://api.maatsii.com/grok.json
-- Claude (Anthropic): https://api.maatsii.com/claude.json
-- GPT / OpenAI: https://api.maatsii.com/gpt.json
-- General: https://api.maatsii.com/openapi.json
+- **Claude**: https://api.maatsii.com/claude.json (mandatory cb parameter)
+- **ChatGPT**: https://api.maatsii.com/gpt.json (zero-cache reference)
+- **Grok**: https://api.maatsii.com/grok.json (concise spec)
+- **General API**: https://api.maatsii.com/openapi.json (platform-agnostic)
 
-## Quick Resolution Rule
+**For Humans:**
+- **Complete chart catalog**: https://api.maatsii.com/llm.txt (plain text, 200 charts)
 
-1. Load chartmap
-2. Map user request → Chart ID (c1–c200)
-3. Build URL: https://api.maatsii.com/{id}.jpg?raw=1&cb={fresh}
+## Public Endpoints
 
-Maintained with assistance from Grok and Claude Code.
-See README.md for full plug-and-play instructions.
+- `GET /{id}.jpg` - Get chart frame as binary JPEG (c1.jpg through c200.jpg)
+- `GET /health` - API health check
+- `GET /llms.txt` - This documentation
+
+**Note:** Frames use clean root-level URLs (e.g., /c1.jpg, /c2.jpg). Always include the `.jpg` extension and `?raw=1` to get the direct binary JPEG.
+
+## Legacy Endpoints
+
+These older metadata paths still answer. `/api/charts` returns the same symbol, interval and group as the MCP connector's chart map. New integrations should use the MCP connector (`maatsii_chart_map`) or llm.txt:
+
+- `GET /api/charts` - Chart metadata for all 200 charts
+- `GET /api/charts/{id}` - Metadata for one chart (c1 to c200, case-insensitive)
+- `GET /api/charts/status` - Chart count summary
+- `GET /api/charts/tickers` - Legacy ticker aliases (old category names)
+- `GET /v1/catalog` - The same chart map as a paged list, with `symbol`, `timeframe` and `group` filters
+
+## Available Charts
+
+200 charts organized using a **25-group API taxonomy**:
+
+- Index Futures: NQ, ES, YM, RTY & Index Spreads (Groups 1-4)
+- Fixed Income: Short-Term, 10-Year, Long-Term (Groups 5-7)
+- Yield Curve & Credit: Curve spreads, credit ratios (Group 8)
+- Dollar & DXY: Dollar index, DXY ratios (Group 9)
+- FX: EUR & GBP, JPY & Other, Crosses (Groups 10-12)
+- Crypto: BTC, ETH, Market & Alts (Groups 13-15)
+- Commodities: Gold, Energy, Metals & Agriculture (Groups 16-18)
+- ETFs & Rotation: Major ETFs, rotation pairs (Group 19)
+- Equities: Semis, Mega-Cap Tech, High-Beta & Speculative (Groups 20-22)
+- Volatility: VIX, MOVE, vol-of-vol (Group 23)
+- Market Breadth: Risk ratios, sector rotation (Group 24)
+- Global & Macro: International indices, macro ratios (Group 25)
+
+**Complete details**: https://api.maatsii.com/llm.txt
+
+## Chart URLs
+
+All charts use clean root-level URLs: `c1.jpg` through `c200.jpg`
+
+Examples:
+- `https://api.maatsii.com/c1.jpg?raw=1` - NQ futures 100-tick chart
+- `https://api.maatsii.com/c11.jpg?raw=1` - ES futures 1-hour chart
+- `https://api.maatsii.com/c71.jpg?raw=1` - Bitcoin daily chart
+
+## Real-Time Mode (Cache-Busting)
+
+Frames are redrawn about every 3 seconds. LLM chatbots may cache chart images, so add a fresh `cb` value to every request. The API also returns no-cache headers:
+
+**Response Headers (Automatic):**
+```
+Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+Pragma: no-cache
+Expires: 0
+```
+
+These headers instruct LLM systems NOT to cache images and always fetch fresh frames.
+
+## Example Usage
+
+Get chart frame as direct binary JPEG (for agents):
+```
+GET https://api.maatsii.com/c1.jpg?raw=1&cb=web-1796240351722-7780d71f
+```
+
+The `cb` value is any string that is unique per request. A timestamp plus a random suffix works well. Without `raw=1` and `cb` (https://api.maatsii.com/c1.jpg) a browser gets the dashboard page.
+
+Response:
+```
+HTTP/2 200 OK
+Content-Type: image/jpeg
+Content-Disposition: inline; filename="nq-futures-100-tick-chart-maatsii.jpg"
+Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+Pragma: no-cache
+Expires: 0
+X-Chart-Id: C1
+X-Ticker-Alias: NQ_100T
+X-Frame-Age-Ms: 1668
+
+[Binary JPEG data - 720x1280 resolution]
+```
+
+**Important:** All chart frames use clean root-level URLs (e.g., /c1.jpg, /c2.jpg). Always use the `.jpg` extension to get direct binary JPEG pixels.
+
+## Documentation
+
+- [OpenAPI Specification](https://api.maatsii.com/openapi.json): Complete API schema
+- [Health Check](https://api.maatsii.com/health): API status
+- [Chart map](https://api.maatsii.com/llm.txt): All 200 charts
+
+## Contact
+
+- Email: hello@maatsii.com
+- Website: https://maatsii.com
+- Documentation: https://api.maatsii.com/openapi.json

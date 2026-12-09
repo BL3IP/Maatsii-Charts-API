@@ -9,3 +9,4 @@ __pycache__/
 lemonade/demo-out/
 lemonade/benchmark-out/
 lemonade/demo-out-test/
+.audit/

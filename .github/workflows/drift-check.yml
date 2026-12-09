@@ -1,0 +1,25 @@
+name: drift check
+
+on:
+  schedule:
+    - cron: "17 14 * * 1"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "*.json"
+      - "docs/llm/**"
+      - "data/**"
+      - "scripts/sync_from_live.py"
+      - ".github/workflows/drift-check.yml"
+
+jobs:
+  drift:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Mirrors equal live
+        # Fails when a repo copy differs from live. It never commits. Fix: run the script with --write and open a pull request.
+        run: python scripts/sync_from_live.py --check

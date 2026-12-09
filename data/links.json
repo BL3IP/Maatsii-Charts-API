@@ -1,0 +1,15 @@
+{
+  "site": "https://maatsii.com",
+  "mcp": "https://mcp.maatsii.com/mcp",
+  "healthz": "https://mcp.maatsii.com/healthz",
+  "frames": "https://api.maatsii.com/{id}.jpg?raw=1&cb={unique}",
+  "chart_list": "https://api.maatsii.com/llm.txt",
+  "repo": "https://github.com/BL3IP/maatsii-mcp",
+  "charts_api_repo": "https://github.com/BL3IP/Maatsii-Charts-API",
+  "plugin_repo": "https://github.com/BL3IP/maatsii-cursor-plugin",
+  "sponsors": "https://github.com/sponsors/BL3IP",
+  "registry": "https://registry.modelcontextprotocol.io/v0/servers?search=com.maatsii",
+  "glama": "https://glama.ai/mcp/connectors/com.maatsii/linreg",
+  "email": "hello@maatsii.com",
+  "x": "https://x.com/MaatsiiAI"
+}

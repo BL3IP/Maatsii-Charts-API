@@ -1,0 +1,21 @@
+name: Bug
+description: A doc is wrong, a frame URL fails, or the Lemonade analyst breaks
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Docs and schemas, Frame URLs, Lemonade analyst]
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: What you did, description: The URL, command or file}
+    validations: {required: true}
+  - type: textarea
+    id: output
+    attributes: {label: What came back, description: Text only. Do not paste setup names or playbook text}
+    validations: {required: true}
+  - type: textarea
+    id: expected
+    attributes: {label: What you expected}
