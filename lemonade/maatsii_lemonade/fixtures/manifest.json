@@ -1,0 +1,139 @@
+{
+  "model": "fixture-vision",
+  "hardware": {
+    "source": "fixture",
+    "os_version": "fixture",
+    "processor": "fixture-cpu",
+    "physical_memory": "fixture",
+    "gpu": "fixture-gpu",
+    "gpu_family": "fixture",
+    "npu": "",
+    "lemonade_version": "fixture"
+  },
+  "setup_cards": [
+    {
+      "id": "#11",
+      "name": "Demo fan setup A",
+      "category": "trend_momentum",
+      "direction": "LONG",
+      "description": "Neutral demo card for offline tests. Real names and playbooks are returned by the connector.",
+      "strengthTier": "consolidation/range",
+      "appliesTo": "all timeframes"
+    },
+    {
+      "id": "#3",
+      "name": "Demo fan setup B",
+      "category": "statistical",
+      "direction": "LONG",
+      "description": "Neutral demo card for offline tests. Real names and playbooks are returned by the connector.",
+      "strengthTier": "consolidation/range",
+      "appliesTo": "all timeframes"
+    }
+  ],
+  "desks": {
+    "NQ": [
+      {
+        "id": "c4",
+        "symbol": "NQ1!",
+        "interval": "15M",
+        "group": "01 NQ",
+        "image": "c4.png",
+        "url": "https://api.maatsii.com/c4.jpg?raw=1&cb=fixture-c4",
+        "prompt_tokens": 40,
+        "completion_tokens": 20,
+        "read": {
+          "trend": "up",
+          "regression_channel_position": "at_support",
+          "matched_setup": {"id": "#11", "name": "Demo fan setup A"},
+          "confidence": 0.82,
+          "dominant_bias": "LONG",
+          "raw_vision_text": "Price pulled back to the rising 15M EQ and held green fan support.",
+          "vision_features": {
+            "fan_support_test": true,
+            "pullback_to_fan": true,
+            "green_fan_hold": true
+          }
+        },
+        "match": {
+          "best": {"id": "#11", "name": "Demo fan setup A", "fit": "strong fit"},
+          "alternates": []
+        }
+      },
+      {
+        "id": "c5",
+        "symbol": "NQ1!",
+        "interval": "1H",
+        "group": "01 NQ",
+        "image": "c5.png",
+        "url": "https://api.maatsii.com/c5.jpg?raw=1&cb=fixture-c5",
+        "prompt_tokens": 40,
+        "completion_tokens": 20,
+        "read": {
+          "trend": "sideways",
+          "regression_channel_position": "at_eq",
+          "matched_setup": {"id": "#3", "name": "Demo fan setup B"},
+          "confidence": 0.55,
+          "dominant_bias": "ANY",
+          "raw_vision_text": "Price oscillates around the 1H EQ.",
+          "vision_features": {
+            "mean_reversion": true
+          }
+        },
+        "match": {
+          "best": {"id": "#11", "name": "Demo fan setup A", "fit": "weak fit"},
+          "alternates": []
+        }
+      }
+    ],
+    "BTC": [
+      {
+        "id": "c69",
+        "symbol": "BTCUSD",
+        "interval": "1H",
+        "group": "13 Crypto BTC",
+        "image": "c69.png",
+        "url": "https://api.maatsii.com/c69.jpg?raw=1&cb=fixture-c69",
+        "prompt_tokens": 40,
+        "completion_tokens": 20,
+        "read": {
+          "trend": "up",
+          "regression_channel_position": "above_eq",
+          "matched_setup": {"id": "#11", "name": "Demo fan setup A"},
+          "confidence": 0.74,
+          "dominant_bias": "LONG",
+          "raw_vision_text": "BTC holds above the 1H EQ.",
+          "vision_features": {
+            "green_fan_hold": true
+          }
+        },
+        "match": {
+          "best": {"id": "#11", "name": "Demo fan setup A", "fit": "strong fit"},
+          "alternates": []
+        }
+      },
+      {
+        "id": "c71",
+        "symbol": "BTCUSD",
+        "interval": "1D",
+        "group": "13 Crypto BTC",
+        "image": "c71.png",
+        "url": "https://api.maatsii.com/c71.jpg?raw=1&cb=fixture-c71",
+        "prompt_tokens": 36,
+        "completion_tokens": 16,
+        "read": {
+          "trend": "unreadable",
+          "regression_channel_position": "unreadable",
+          "matched_setup": null,
+          "confidence": 0.2,
+          "dominant_bias": "ANY",
+          "raw_vision_text": "Daily title is readable. Fan position is not clear enough to name a setup.",
+          "vision_features": {}
+        },
+        "match": {
+          "best": null,
+          "alternates": []
+        }
+      }
+    ]
+  }
+}

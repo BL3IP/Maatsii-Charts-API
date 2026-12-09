@@ -1,5 +1,7 @@
 # Maatsii Chart API for LLMs & AI Agents
 
+Local vision reads of these charts through AMD Lemonade live in the lemonade package. Start at the repository README.
+
 **Real-time, annotated financial chart frames purpose-built for vision models.**
 
 Maatsii serves 200 canonical charts (C1–C200) across 25 asset groups with clean, zero-cache public endpoints optimized for autonomous use by frontier LLMs (Grok, Claude, GPT-4o, etc.).
