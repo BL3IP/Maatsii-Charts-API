@@ -96,6 +96,12 @@ PYTHONPATH=lemonade python3 -m unittest discover -s lemonade/tests -v
 
 Email hello@maatsii.com. Bugs and requests: [issues](https://github.com/BL3IP/Maatsii-Charts-API/issues).
 
+## Support
+
+Maatsii is free to use. [![Monthly cost](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBL3IP%2Fmaatsii-mcp%2Fmain%2Fdata%2Fcosts.json&query=%24.summary.including_estimated_usd&prefix=%24&label=monthly%20cost&color=0f172a)](https://github.com/BL3IP/maatsii-mcp/blob/main/docs/costs.md) [![Costs covered](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBL3IP%2Fmaatsii-mcp%2Fmain%2Fdata%2Fcosts.json&query=%24.summary.covered_pct&suffix=%25&label=costs%20covered&color=f97316)](https://github.com/sponsors/BL3IP)
+
+[Sponsor on GitHub](https://github.com/sponsors/BL3IP). [What it costs](https://github.com/BL3IP/maatsii-mcp/blob/main/docs/costs.md). [What more compute unlocks](https://github.com/BL3IP/maatsii-mcp/blob/main/docs/compute-roadmap.md). [Get involved](https://github.com/BL3IP/maatsii-mcp/blob/main/docs/get-involved.md). [Sponsors](https://github.com/BL3IP/maatsii-mcp/blob/main/SPONSORS.md).
+
 ## Disclaimer
 
 Not financial advice. Charts are rendered with TradingView. Maatsii is not affiliated with TradingView, Anthropic, OpenAI, xAI, Cursor, Microsoft or AMD.
