@@ -5,6 +5,7 @@ Format: Keep a Changelog. Dates are YYYY-MM-DD.
 ## Unreleased
 
 ### Added
+- `FUNDING.yml` links to the support section on maatsii.com. Mirrors resynced: measured frame age wording, and `raw` is optional in `openapi.json`.
 - `FUNDING.yml`, a Support section in the README, and `lemonade/BENCHMARKS.md`.
 - `scripts/sync_from_live.py`: mirrors the six live docs, the connector chart map and the shared facts. Supports `--check` and `--write`.
 - Weekly drift check workflow that fails when a mirror differs from live.
