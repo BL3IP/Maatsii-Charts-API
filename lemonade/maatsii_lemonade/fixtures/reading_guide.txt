@@ -1,0 +1,9 @@
+How to read a Maatsii chart.
+
+The price is on the right axis.
+The black last-price tag equals the header Close.
+Fan labels are a timeframe plus R, S, or EQ.
+R is resistance. S is support. EQ is the regression centerline.
+Do not invent a price that is not printed.
+No volume profile and no VWAP are printed. The printed mid is the labelled EQ.
+The chart title is the ground truth for symbol and timeframe.

@@ -3,3 +3,9 @@
 .env
 .env.local
 node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+lemonade/demo-out/
+lemonade/benchmark-out/
+lemonade/demo-out-test/
