@@ -162,36 +162,27 @@ Reported fields:
 * model id
 * hardware from `GET /v1/system-info` when Lemonade is up (processor, memory, AMD GPU, NPU). Fixture mode labels the hardware as `fixture`. If system info is down, the tool records host CPU and memory instead.
 
-Fixture timings measure the local stub. They are not GPU numbers. Put real Strix Halo numbers in the section below.
+Fixture timings measure the local stub. They are not GPU numbers.
 
-## Demo video
+## Demo
 
-Paste the recording URL here.
+```bash
+bash lemonade/scripts/demo.sh
+```
 
-Record `bash lemonade/scripts/demo.sh` for the offline path, then one live `run` if Lemonade is installed. Keep the terminal readable. Show `benchmark.md` at the end.
+The script runs the offline path end to end: two desks read from the sample charts, then the benchmark summary. No Lemonade, GPU or credentials needed.
 
-## Strix Halo results
+## Benchmarks on AMD hardware
 
-Pending. Run the live benchmark on an AMD Ryzen AI Max+ 395 (Strix Halo, Radeon 8060S, `gfx1151`) and paste `benchmark.md` here.
+No runs on AMD hardware are published yet. Runs are published as measured, with the hardware, Lemonade version and model id, in [maatsii-mcp docs/benchmarks](https://github.com/BL3IP/maatsii-mcp/tree/main/docs/benchmarks). The method is fixed there too. Commands: [BENCHMARKS.md](BENCHMARKS.md).
 
-Suggested model to try first: `Qwen3.8-27B-ROCmFP4-STRIX-MTP` if `lemonade list` still shows it with a `vision` label. Otherwise use the largest `vision` model that fits in memory.
+To run it yourself on an AMD Ryzen AI Max system, start with the largest model that `lemonade list` labels `vision` and that fits in memory, then run the `bench` command above without `--fixture`.
 
-| Field | Result |
-| --- | --- |
-| Date | |
-| Lemonade version | |
-| Model | |
-| Charts per minute | |
-| Latency p50 ms | |
-| Latency p95 ms | |
-| Tokens per second | |
-| Concurrent desks | |
+## AMD Lemonade Developer Challenge
 
-## Challenge status
+This project is built for the challenge. Source: https://www.amd.com/en/developer/resources/technical-articles/2026/join-the-lemonade-developer-challenge.html
 
-Source: https://www.amd.com/en/developer/resources/technical-articles/2026/join-the-lemonade-developer-challenge.html
-
-Checked 2026-12-09. The article is dated 2026-02-15 and was modified 2026-03-25. It does not publish a calendar end date. It says the challenge continues until supplies of the prize laptop are exhausted, and that supply is limited. The page was still up on the check date. That is not a promise that prizes remain.
+Checked 2026-12-09. The article is dated 2026-02-15 and was modified 2026-03-25. It does not publish a calendar end date. It says the challenge continues until supplies of the prize laptop are exhausted, and that supply is limited.
 
 What AMD asks for:
 
@@ -201,18 +192,9 @@ What AMD asks for:
 4. The submission form: https://account.amd.com/en/member/ai-dev-program/lemonade-challenge.html
 5. A recorded demo or a link, which the page calls out as bonus points.
 
-Judging, in the page's words: community impact (docs, clarity, usefulness), technical depth and quality, creativity. Example entries include an integration with a demo, and a performance eval with methodology, metrics, and results.
+Judging, in the page's words: community impact (docs, clarity, usefulness), technical depth and quality, creativity.
 
-What is done in this repo: the integration, fixture mode, tests, CI, benchmark output, and these docs. What is not done: the AMD form, the Discord post, the demo recording, and a real Strix Halo benchmark. Those need Jason.
-
-## What Jason still does
-
-1. Install Lemonade and pull a vision model. Commands are above.
-2. Run `python3 -m maatsii_lemonade run --desks NQ,BTC` once and confirm the JSON reads look sane on a real chart.
-3. Record the demo. Paste the URL into the Demo video section.
-4. On the Strix Halo box, run `bench` and paste `benchmark.md` into Strix Halo results.
-5. Join the AMD AI Developer Program and the Discord channel.
-6. Submit the form with this repo URL, the benchmark, and the video.
+## Keys
 
 Maatsii MCP does not need a key. Lemonade does not need a key unless you set `LEMONADE_API_KEY` yourself.
 
@@ -232,6 +214,6 @@ Env vars: `LEMONADE_BASE_URL`, `LEMONADE_MODEL`, `LEMONADE_API_KEY`, `MAATSII_MC
 PYTHONPATH=lemonade python3 -m unittest discover -s lemonade/tests -v
 ```
 
-CI is `.github/workflows/lemonade-ci.yml`. It runs that same command on Ubuntu with Python 3.12.
+CI is `.github/workflows/lemonade-ci.yml`. It runs that same command on Ubuntu with Python 3.11, 3.12 and 3.13, then the offline demo.
 
 Contributing: [CONTRIBUTING.md](CONTRIBUTING.md).
