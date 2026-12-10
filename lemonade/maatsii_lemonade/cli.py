@@ -47,7 +47,7 @@ def _parser() -> argparse.ArgumentParser:
     add_shared(run, fixture_default=False)
     bench = sub.add_parser("bench", help="Read desks and write latency, throughput, and token stats.")
     add_shared(bench, fixture_default=False)
-    demo = sub.add_parser("demo", help="Fixture run for a screen recording. No credentials.")
+    demo = sub.add_parser("demo", help="Offline run on sample charts. No credentials.")
     demo.add_argument("--out", default="lemonade/demo-out")
     demo.add_argument("--desks", default="NQ,BTC")
     return parser

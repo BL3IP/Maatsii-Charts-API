@@ -10,7 +10,7 @@ MIT license. Same license as the rest of this repo.
 
 Cloud vision sends every frame to someone else's GPU. These frames are live market structure. Lemonade serves an OpenAI compatible API on `localhost:13305`, picks a CPU, GPU, or NPU backend for the box, and keeps the weights local. The analyst then only needs the public Maatsii MCP connector, which does not use an API key.
 
-Judged work for the AMD Lemonade Developer Challenge should stay open source, show a real Lemonade integration, and be useful to someone else. This project is that integration: multi desk vision reads, a cross-check against the 64 setup library, and a benchmark you can rerun.
+This project is an open source Lemonade integration you can run and reuse: multi desk vision reads, a cross-check against the 64 setup library, and a benchmark you can rerun.
 
 ## Architecture
 
