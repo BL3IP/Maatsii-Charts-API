@@ -4,6 +4,9 @@ Format: Keep a Changelog. Dates are YYYY-MM-DD.
 
 ## Unreleased
 
+### Changed
+- `lemonade/README.md`: removed the unfinished demo video and results placeholders and the internal task list. It now says plainly that no AMD hardware runs are published yet and links to where they will be.
+
 ### Added
 - `FUNDING.yml` links to the support section on maatsii.com. Mirrors resynced: measured frame age wording, and `raw` is optional in `openapi.json`.
 - `FUNDING.yml`, a Support section in the README, and `lemonade/BENCHMARKS.md`.
